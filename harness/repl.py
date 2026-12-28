@@ -35,7 +35,17 @@ def judge(op, **kw):
 
 
 BKS = json.loads((ROOT / "data" / "xtw_bks_table.json").read_text())
+XLTW = sorted(p.stem for p in (ROOT / "data" / "xltw_test").glob("*.vrp")) if (ROOT / "data" / "xltw_test").exists() else []
 ledger = Ledger(ROOT / "results" / "ledger.jsonl")
+
+
+def trace(run_id, tail=200):
+    """Lê o stderr completo (trace) gravado pelo juiz para um id do ledger."""
+    p = ROOT / "results" / "traces" / f"{int(run_id):06d}.log"
+    if not p.exists():
+        return "(sem trace para este id)"
+    lines = p.read_text(errors="replace").splitlines()
+    return "\n".join(lines[-tail:] if tail else lines)
 
 
 class RemoteMemory:

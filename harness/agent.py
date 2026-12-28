@@ -96,11 +96,11 @@ def main():
                   f"{state}\n{safefs.read_bytes(STATE / "memory", "DIGEST.md").decode() if journal.exists() else '(diário vazio)'}\n"
                   + (AUDIT if stalled else ""))
         session, c, text = ask(prompt, args, None, log)
-        cost += c
         print(f"--- fase {phase}: US$ {c:.2f}\n{text}", flush=True)
         if session:
-            _, c, _ = ask(REFLECT, args, session, log)
-            cost += c
+            _, c_after, _ = ask(REFLECT, args, session, log)
+            c = max(c, c_after)  # --resume devolve total_cost_usd cumulativo da sessão
+        cost += c
         stalled = progress() == before
     print(f"fim: {phase} fases, US$ {cost:.2f}, transcrição em {log}")
 

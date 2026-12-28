@@ -93,30 +93,33 @@ def agent_bytes(rel):
         return safefs.read_bytes(WORK, Path(*parts[1:]))
     if parts == ("core", "sisr.cpp"):
         return (ROOT / rel).read_bytes()
-    if parts[:2] == ("results", "bin") and len(parts) == 3 and parts[2].endswith(".cpp"):
+    if parts[:2] == ("results", "bin") and len(parts) == 3 and parts[2].endswith((".cpp", ".py")):
         return safefs.read_bytes(RESULTS / "bin", parts[2])
     raise ValueError(f"arquivo fora de workspace/: {rel}")
 
 
 def build(source):
-    """Compila (uma vez por conteúdo) num sandbox limitado e devolve (binário, hash do fonte)."""
+    """Prepara um solver (.cpp compilado em sandbox ou .py interpretado) e devolve (caminho, hash, ext)."""
     text = agent_bytes(source)
+    ext = ".py" if str(source).endswith(".py") else ".cpp"
     digest = verify.hashlib.sha256(text).hexdigest()
-    out = RESULTS / "bin" / digest[:16]
+    out = RESULTS / "bin" / (digest[:16] + (".py" if ext == ".py" else ""))
     with lock:
         if not out.exists():
-            with tempfile.TemporaryDirectory() as tmp:
-                (Path(tmp) / "solver.cpp").write_bytes(text)
-                code, _, err = sandbox.run(sandbox.limits(cpu_s=120) + ["taskset", "-c", SPARE] + jail(tmp)
-                                           + CXX + ["-o", "/tmp/job/solver", "/tmp/job/solver.cpp"], 300)
-                if code:
-                    raise ValueError("falha de compilação:\n" + err[:3000])
-                out.parent.mkdir(parents=True, exist_ok=True)
-                # o fonte é guardado junto do binário para a execução ser reproduzível
-                out.with_suffix(".cpp").write_bytes(text)
-                out.write_bytes(safefs.read_bytes(tmp, "solver"))
-                out.chmod(0o755)
-    return out, digest
+            out.parent.mkdir(parents=True, exist_ok=True)
+            if ext == ".py":
+                out.write_bytes(text)
+            else:
+                with tempfile.TemporaryDirectory() as tmp:
+                    (Path(tmp) / "solver.cpp").write_bytes(text)
+                    code, _, err = sandbox.run(sandbox.limits(cpu_s=120) + ["taskset", "-c", SPARE] + jail(tmp)
+                                               + CXX + ["-o", "/tmp/job/solver", "/tmp/job/solver.cpp"], 300)
+                    if code:
+                        raise ValueError("falha de compilação:\n" + err[:3000])
+                    out.with_suffix(".cpp").write_bytes(text)
+                    out.write_bytes(safefs.read_bytes(tmp, "solver"))
+                    out.chmod(0o755)
+    return out, digest, ext
 
 
 def place_init(spec, name, tmp):
@@ -159,14 +162,15 @@ def record(name, routes, meta):
 
 
 def run_job(build_info, job):
-    binary, digest = build_info
+    binary, digest, ext = build_info
     name, limit, seed = job["instance"], float(job["time"]), int(job["seed"])
     args = [str(a) for a in job.get("args", [])]
     core = free_cores.get()
     try:
         with tempfile.TemporaryDirectory() as tmp:
             tmp = Path(tmp)
-            shutil.copy(binary, tmp / "solver")
+            target_name = "solver.py" if ext == ".py" else "solver"
+            shutil.copy(binary, tmp / target_name)
             shutil.copy(instance_path(name), tmp / "instance.vrp")
             init_sha = None
             if job.get("init"):
@@ -174,8 +178,9 @@ def run_job(build_info, job):
                 args += ["--init", "/tmp/job/init.sol"]
             if job.get("pool"):
                 args += ["--pool", "/tmp/job/pool.txt"]
-            cmd = sandbox.limits(cpu_s=limit + 30) + ["taskset", "-c", str(core)] + jail(tmp) + [
-                "/tmp/job/solver", "/tmp/job/instance.vrp", str(limit), str(seed)] + args
+            runner = ["/usr/bin/python3", "/tmp/job/solver.py"] if ext == ".py" else ["/tmp/job/solver"]
+            cmd = sandbox.limits(cpu_s=limit + 30) + ["taskset", "-c", str(core)] + jail(tmp) + runner + [
+                "/tmp/job/instance.vrp", str(limit), str(seed)] + args
             start = time.monotonic()
             code, stdout, stderr = sandbox.run(cmd, limit + 30)
             wall = time.monotonic() - start
@@ -184,6 +189,11 @@ def run_job(build_info, job):
                         label=str(job.get("label", ""))[:60], returncode=code, stderr=stderr[-300:])
             res = record(name, verify.parse_solutions(stdout), meta)
             res["wall"] = meta["wall"]
+            if stderr:
+                tr = RESULTS / "traces" / f"{res['id']:06d}.log"
+                tr.parent.mkdir(parents=True, exist_ok=True)
+                tr.write_text(stderr[:1_000_000], errors="replace")
+                res["trace"] = f"results/traces/{res['id']:06d}.log"
             if job.get("pool") and os.path.lexists(tmp / "pool.txt"):
                 try:  # o solver controla este arquivo: nada de atalhos, e o destino é fora do seu alcance
                     data = safefs.read_bytes(tmp, "pool.txt")
