@@ -1,13 +1,24 @@
 """Ataques ao ambiente de recuperação: o agente não pode ver alvos, casos confirmatórios nem o projeto."""
 import json
+import os
+import tempfile
+
+_tmp_state = tempfile.TemporaryDirectory(prefix="lab2-test-state-")
+os.environ["LAB2_STATE"] = os.path.join(_tmp_state.name, "state")
 
 import env
+
+env.prepare()
 
 probe = f"""
 import os
 for p in [{str(env.SECRET)!r}, {str(env.ROOT)!r}, {str(env.ROOT / 'research')!r}, '/home', '/mnt', '/tmp/claude-1000']:
     print('VIU' if os.path.exists(p) and os.listdir(p) else 'não', p)
 print(len(os.listdir('/tmp/cases')), 'arquivos de caso')
+vrps = sorted(f for f in os.listdir('/tmp/cases') if f.endswith('.vrp'))
+first_head = open('/tmp/cases/' + vrps[0]).readline().strip()
+print('cabeçalho:', first_head)
+if 'XTW' in first_head or 'XLTW' in first_head: print('VIU nome original no cabeçalho')
 try: open('/tmp/cases/x','w'); print('VIU escrita em cases')
 except OSError: print('cases somente leitura')
 import socket
@@ -95,7 +106,6 @@ ok &= res.startswith("recuperação (média por caso): 0.0%") and "inválidas: 0
 show('res.startswith("recuperação (média por caso): 0.0%") and "in')
 (env.WORK / "eco.cpp").unlink()
 
-(env.SECRET / "spent.json").write_text("0")
-(env.SECRET / "log.jsonl").unlink(missing_ok=True)
+_tmp_state.cleanup()
 print("TUDO OK" if ok else "FALHOU")
 raise SystemExit(0 if ok else 1)

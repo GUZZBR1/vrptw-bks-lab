@@ -31,7 +31,7 @@ import sandbox  # noqa: E402
 import verify  # noqa: E402
 
 LAB = ROOT / "lab2"
-STATE = LAB / "state"
+STATE = Path(os.environ.get("LAB2_STATE", str(LAB / "state")))
 CASES, WORK = STATE / "cases", STATE / "workspace"
 SECRET = STATE / "judge"  # alvos, partição, log, binários: nunca montado no sandbox
 _physical, _cores = procs.physical_cpus()
@@ -56,6 +56,18 @@ def spend(seconds):
     return total
 
 
+def _sanitize_vrp(text, name):
+    out = []
+    for line in text.splitlines():
+        if line.startswith("NAME"):
+            out.append(f"NAME : {name}")
+        elif line.startswith("COMMENT"):
+            continue
+        else:
+            out.append(line)
+    return "\n".join(out) + "\n"
+
+
 def prepare():
     if STATE.exists():
         raise SystemExit("estado já existe")
@@ -77,7 +89,8 @@ def prepare():
         part = "confirm" if cid in held else "dev"
         name = f"caso{i:02d}"  # nome neutro: não revela a instância nem o passo
         folder = CASES / "dev" if part == "dev" else SECRET / "confirm"
-        shutil.copy(ROOT / "research/cases" / f"{cid}.vrp", folder / f"{name}.vrp")
+        raw_vrp = (ROOT / "research/cases" / f"{cid}.vrp").read_text()
+        (folder / f"{name}.vrp").write_text(_sanitize_vrp(raw_vrp, name))
         shutil.copy(ROOT / "research/cases" / f"{cid}.old.sol", folder / f"{name}.old.sol")
         meta[name] = dict(part=part, origem=cid, antigo=rows[cid]["antigo"], alvo=rows[cid]["alvo"])
     (SECRET / "meta.json").write_text(json.dumps(meta, indent=1))
@@ -92,7 +105,7 @@ def relabel(folder, name, tmp, rng):
     rng.shuffle(order)
     ids = [0] + order
     pos = {c: i for i, c in enumerate(ids)}
-    head = (folder / f"{name}.vrp").read_text().split("NODE_COORD_SECTION")[0]
+    head = _sanitize_vrp((folder / f"{name}.vrp").read_text().split("NODE_COORD_SECTION")[0], name)
     text = [head.rstrip("\n")]
     for sec, row in (("NODE_COORD_SECTION", lambda c: "%d %d" % tuple(I["xy"][c])), ("DEMAND_SECTION", lambda c: str(I["q"][c])),
                      ("SERVICE_TIME_SECTION", lambda c: str(I["s"][c])), ("TIME_WINDOW_SECTION", lambda c: "%d %d" % tuple(I["tw"][c]))):

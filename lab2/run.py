@@ -41,7 +41,15 @@ def rounds(config, log, cwd, start, cost, phase):
         with open(log, "a") as f:
             proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, cwd=cwd,
                                     env=dict(__import__("os").environ, MCP_TOOL_TIMEOUT="1200000"))
-            killer = __import__("threading").Timer(MAX_S - (time.time() - start), proc.kill)
+
+            def _stop_proc():
+                proc.terminate()
+                try:
+                    proc.wait(timeout=10)
+                except subprocess.TimeoutExpired:
+                    proc.kill()
+
+            killer = __import__("threading").Timer(MAX_S - (time.time() - start), _stop_proc)
             killer.start()
             proc.stdin.write(prompt)
             proc.stdin.close()
@@ -53,11 +61,12 @@ def rounds(config, log, cwd, start, cost, phase):
             proc.wait()
             killer.cancel()
         if not result:
-            print("sessão sem resultado; veja", log)
+            print("sessão sem resultado (custo da sessão não contabilizado); veja", log)
             break
         cost += result.get("total_cost_usd", 0) or 0
         print(f"--- sessão {phase}: acumulado US$ {cost:.2f} ({result.get('subtype')})\n{result.get('result', '')}", flush=True)
-    print(f"fim: {phase} sessões, US$ {cost:.2f}, CPU {env.load(env.SECRET / 'spent.json', 0.0) / 3600:.2f} núcleo-h")
+    cost_str = f"US$ {cost:.2f}" if result else f">= US$ {cost:.2f} (última sessão interrompida)"
+    print(f"fim: {phase} sessões, {cost_str}, CPU {env.load(env.SECRET / 'spent.json', 0.0) / 3600:.2f} núcleo-h")
 
 
 if __name__ == "__main__":
