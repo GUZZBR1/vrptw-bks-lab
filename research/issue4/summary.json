@@ -1,0 +1,210 @@
+{
+  "XLTW-Test-n1048": {
+    "s1_60s": {
+      "baseline": [
+        8,
+        52157
+      ],
+      "stall_005": [
+        8,
+        52331
+      ],
+      "interleave": [
+        8,
+        54195
+      ],
+      "no_eject": [
+        8,
+        53204
+      ]
+    },
+    "s1_300s": {
+      "baseline": [
+        8,
+        52089
+      ],
+      "stall_005": [
+        8,
+        51526
+      ],
+      "interleave": [
+        8,
+        52713
+      ],
+      "no_eject": [
+        8,
+        52819
+      ]
+    },
+    "s1_full": {
+      "baseline": [
+        8,
+        51276
+      ],
+      "stall_005": [
+        8,
+        51006
+      ],
+      "interleave": [
+        8,
+        51715
+      ],
+      "no_eject": [
+        8,
+        52087
+      ]
+    },
+    "s2_60s": {
+      "baseline": [
+        8,
+        52537
+      ],
+      "stall_005": [
+        9,
+        49639
+      ],
+      "interleave": [
+        8,
+        52484
+      ],
+      "no_eject": [
+        9,
+        49518
+      ]
+    },
+    "s2_300s": {
+      "baseline": [
+        8,
+        51782
+      ],
+      "stall_005": [
+        8,
+        52078
+      ],
+      "interleave": [
+        8,
+        51576
+      ],
+      "no_eject": [
+        9,
+        49325
+      ]
+    },
+    "corr_60s_vs_full": {
+      "spearman": 0.6,
+      "kendall": 0.3333
+    },
+    "corr_300s_vs_full": {
+      "spearman": 1.0,
+      "kendall": 1.0
+    },
+    "corr_60s_vs_300s": {
+      "spearman": 0.6,
+      "kendall": 0.3333
+    }
+  },
+  "XLTW-Test-n2028": {
+    "s1_60s": {
+      "baseline": [
+        103,
+        113350
+      ],
+      "stall_005": [
+        103,
+        111448
+      ],
+      "interleave": [
+        102,
+        113808
+      ],
+      "no_eject": [
+        103,
+        112494
+      ]
+    },
+    "s1_300s": {
+      "baseline": [
+        100,
+        110868
+      ],
+      "stall_005": [
+        101,
+        109563
+      ],
+      "interleave": [
+        100,
+        110514
+      ],
+      "no_eject": [
+        102,
+        110448
+      ]
+    },
+    "s1_full": {
+      "baseline": [
+        99,
+        108317
+      ],
+      "stall_005": [
+        100,
+        108209
+      ],
+      "interleave": [
+        99,
+        108705
+      ],
+      "no_eject": [
+        99,
+        108566
+      ]
+    },
+    "s2_60s": {
+      "baseline": [
+        103,
+        113109
+      ],
+      "stall_005": [
+        103,
+        111111
+      ],
+      "interleave": [
+        101,
+        113471
+      ],
+      "no_eject": [
+        103,
+        112232
+      ]
+    },
+    "s2_300s": {
+      "baseline": [
+        101,
+        110665
+      ],
+      "stall_005": [
+        102,
+        110057
+      ],
+      "interleave": [
+        100,
+        111377
+      ],
+      "no_eject": [
+        102,
+        110615
+      ]
+    },
+    "corr_60s_vs_full": {
+      "spearman": -0.8,
+      "kendall": -0.6667
+    },
+    "corr_300s_vs_full": {
+      "spearman": 0.0,
+      "kendall": 0.0
+    },
+    "corr_60s_vs_300s": {
+      "spearman": 0.4,
+      "kendall": 0.3333
+    }
+  }
+}
