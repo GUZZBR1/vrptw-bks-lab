@@ -1,0 +1,1 @@
+- S1: HGS próprio (/tmp/work/hgs.cpp: penalidades carga/TW, SREX, SWAP*) recupera 27% a 30s vs 23% da ref no mesmo lote; juiz exige linha "Cost N". Em 16/24 casos todos os métodos (HGS e SISR) devolvem exatamente a solução antiga. Testando: GLS em arcos, proibir-arcos+reotimizar, init do zero.
