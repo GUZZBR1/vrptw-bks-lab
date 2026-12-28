@@ -1,0 +1,82 @@
+[
+  {
+    "instance": "XLTW-Test-n1048.vrp",
+    "seed": 1,
+    "limit": 300,
+    "ok": true,
+    "k": 8,
+    "d": 50631,
+    "wall": 300.0,
+    "why": "ok"
+  },
+  {
+    "instance": "XLTW-Test-n1048.vrp",
+    "seed": 2,
+    "limit": 300,
+    "ok": true,
+    "k": 7,
+    "d": 57845,
+    "wall": 300.0,
+    "why": "ok"
+  },
+  {
+    "instance": "XLTW-Test-n2028.vrp",
+    "seed": 1,
+    "limit": 300,
+    "ok": true,
+    "k": 100,
+    "d": 108721,
+    "wall": 300.0,
+    "why": "ok"
+  },
+  {
+    "instance": "XLTW-Test-n2028.vrp",
+    "seed": 2,
+    "limit": 300,
+    "ok": true,
+    "k": 100,
+    "d": 108606,
+    "wall": 300.0,
+    "why": "ok"
+  },
+  {
+    "instance": "XLTW-Test-n5061.vrp",
+    "seed": 1,
+    "limit": 300,
+    "ok": true,
+    "k": 216,
+    "d": 201008,
+    "wall": 300.0,
+    "why": "ok"
+  },
+  {
+    "instance": "XLTW-Test-n5061.vrp",
+    "seed": 2,
+    "limit": 300,
+    "ok": true,
+    "k": 217,
+    "d": 201426,
+    "wall": 300.1,
+    "why": "ok"
+  },
+  {
+    "instance": "XLTW-Test-n10001.vrp",
+    "seed": 1,
+    "limit": 300,
+    "ok": true,
+    "k": 262,
+    "d": 446794,
+    "wall": 300.0,
+    "why": "ok"
+  },
+  {
+    "instance": "XLTW-Test-n10001.vrp",
+    "seed": 2,
+    "limit": 300,
+    "ok": true,
+    "k": 262,
+    "d": 446198,
+    "wall": 300.0,
+    "why": "ok"
+  }
+]

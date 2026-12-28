@@ -1,0 +1,226 @@
+{
+  "neon_solver|XLTW-Test-n1048.vrp": {
+    "ok": true,
+    "k": 7,
+    "d": 59053,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x5|XLTW-Test-n1048.vrp": {
+    "ok": true,
+    "k": 8,
+    "d": 53211,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x6|XLTW-Test-n1048.vrp": {
+    "ok": true,
+    "k": 7,
+    "d": 58570,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x7|XLTW-Test-n1048.vrp": {
+    "ok": true,
+    "k": 8,
+    "d": 54267,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x8|XLTW-Test-n1048.vrp": {
+    "ok": true,
+    "k": 8,
+    "d": 53166,
+    "wall": 29.7,
+    "why": "ok"
+  },
+  "swarm_x9|XLTW-Test-n1048.vrp": {
+    "ok": true,
+    "k": 8,
+    "d": 50786,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x10|XLTW-Test-n1048.vrp": {
+    "ok": true,
+    "k": 8,
+    "d": 52979,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x11|XLTW-Test-n1048.vrp": {
+    "ok": true,
+    "k": 8,
+    "d": 54396,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "neon_solver|XLTW-Test-n2028.vrp": {
+    "ok": true,
+    "k": 101,
+    "d": 109603,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x5|XLTW-Test-n2028.vrp": {
+    "ok": true,
+    "k": 101,
+    "d": 109345,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x6|XLTW-Test-n2028.vrp": {
+    "ok": true,
+    "k": 101,
+    "d": 109568,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x7|XLTW-Test-n2028.vrp": {
+    "ok": true,
+    "k": 100,
+    "d": 109991,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x8|XLTW-Test-n2028.vrp": {
+    "ok": true,
+    "k": 101,
+    "d": 109970,
+    "wall": 29.7,
+    "why": "ok"
+  },
+  "swarm_x9|XLTW-Test-n2028.vrp": {
+    "ok": true,
+    "k": 101,
+    "d": 109857,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x10|XLTW-Test-n2028.vrp": {
+    "ok": true,
+    "k": 101,
+    "d": 109561,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x11|XLTW-Test-n2028.vrp": {
+    "ok": true,
+    "k": 101,
+    "d": 109154,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "neon_solver|XLTW-Test-n5061.vrp": {
+    "ok": true,
+    "k": 218,
+    "d": 202955,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x5|XLTW-Test-n5061.vrp": {
+    "ok": true,
+    "k": 219,
+    "d": 203107,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x6|XLTW-Test-n5061.vrp": {
+    "ok": true,
+    "k": 219,
+    "d": 203680,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x7|XLTW-Test-n5061.vrp": {
+    "ok": true,
+    "k": 219,
+    "d": 203454,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x8|XLTW-Test-n5061.vrp": {
+    "ok": true,
+    "k": 219,
+    "d": 203031,
+    "wall": 29.7,
+    "why": "ok"
+  },
+  "swarm_x9|XLTW-Test-n5061.vrp": {
+    "ok": true,
+    "k": 219,
+    "d": 203519,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x10|XLTW-Test-n5061.vrp": {
+    "ok": true,
+    "k": 219,
+    "d": 202744,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x11|XLTW-Test-n5061.vrp": {
+    "ok": true,
+    "k": 219,
+    "d": 203018,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "neon_solver|XLTW-Test-n10001.vrp": {
+    "ok": true,
+    "k": 263,
+    "d": 465232,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x5|XLTW-Test-n10001.vrp": {
+    "ok": true,
+    "k": 262,
+    "d": 452072,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x6|XLTW-Test-n10001.vrp": {
+    "ok": true,
+    "k": 263,
+    "d": 466201,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x7|XLTW-Test-n10001.vrp": {
+    "ok": true,
+    "k": 261,
+    "d": 573734,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x8|XLTW-Test-n10001.vrp": {
+    "ok": true,
+    "k": 263,
+    "d": 450805,
+    "wall": 29.8,
+    "why": "ok"
+  },
+  "swarm_x9|XLTW-Test-n10001.vrp": {
+    "ok": true,
+    "k": 263,
+    "d": 452573,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x10|XLTW-Test-n10001.vrp": {
+    "ok": true,
+    "k": 262,
+    "d": 454966,
+    "wall": 29.6,
+    "why": "ok"
+  },
+  "swarm_x11|XLTW-Test-n10001.vrp": {
+    "ok": true,
+    "k": 262,
+    "d": 471685,
+    "wall": 29.6,
+    "why": "ok"
+  }
+}
