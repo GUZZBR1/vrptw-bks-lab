@@ -69,6 +69,16 @@ def result(ticket, wait=False):
     return judge("result", ticket=ticket, wait=wait)
 
 
+def remote_submit(source, jobs, shards=8, timeout=600):
+    """Submete lote remoto em paralelo no Kaggle (5 máquinas) + Colab (3 máquinas), assíncrono."""
+    return judge("remote_submit", source=source, jobs=jobs, shards=shards, timeout=timeout)
+
+
+def remote_collect(ticket, wait=600):
+    """Coleta e devolve resultados re-verificados localmente de um lote remoto."""
+    return judge("remote_collect", ticket=ticket, wait=wait)
+
+
 def evaluate(jobs, source=None):
     return judge("evaluate", jobs=jobs, source=source)
 
