@@ -1,0 +1,6178 @@
+{
+"XTW-n469": [
+{
+"routes": 13,
+"dist": 38933,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/21 12:58:24"
+},
+{
+"routes": 13,
+"dist": 39038,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/21 08:56:12"
+},
+{
+"routes": 13,
+"dist": 39041,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/21 07:51:42"
+},
+{
+"routes": 13,
+"dist": 39658,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/21 06:52:40"
+},
+{
+"routes": 13,
+"dist": 39707,
+"who": "Julien Darlay (Hexaly)",
+"ts": "2026/12/16 07:33:32"
+},
+{
+"routes": 13,
+"dist": 39814,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 13,
+"dist": 39868,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 15:21:39"
+},
+{
+"routes": 13,
+"dist": 39897,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 13,
+"dist": 39920,
+"who": "inicial",
+"ts": "2026/11/10 13:10:35"
+},
+{
+"routes": 13,
+"dist": 39934,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 13,
+"dist": 40017,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 13,
+"dist": 40096,
+"who": "inicial",
+"ts": "2026/11/05 11:01:05"
+},
+{
+"routes": 13,
+"dist": 40111,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 13,
+"dist": 40142,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 13,
+"dist": 40211,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n303": [
+{
+"routes": 66,
+"dist": 70719,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n502": [
+{
+"routes": 46,
+"dist": 87133,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 11:06:34"
+},
+{
+"routes": 46,
+"dist": 87156,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 07:15:22"
+},
+{
+"routes": 46,
+"dist": 87191,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 46,
+"dist": 87206,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/13 01:53:39"
+},
+{
+"routes": 46,
+"dist": 87210,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 46,
+"dist": 87264,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 46,
+"dist": 87269,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 46,
+"dist": 87278,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 46,
+"dist": 87303,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 46,
+"dist": 87369,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:06:46"
+},
+{
+"routes": 46,
+"dist": 87382,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 46,
+"dist": 87429,
+"who": "inicial",
+"ts": "2026/11/05 11:01:05"
+},
+{
+"routes": 46,
+"dist": 87466,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 46,
+"dist": 87501,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 46,
+"dist": 87513,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n294": [
+{
+"routes": 22,
+"dist": 36728,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/26 20:08:10"
+},
+{
+"routes": 22,
+"dist": 36741,
+"who": "Nilesh Patil & Prof. Rupesh Nasre (PACE Lab, Indian Institute of technology Madras)",
+"ts": "2026/11/13 10:07:31"
+},
+{
+"routes": 22,
+"dist": 36762,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 10:05:32"
+},
+{
+"routes": 22,
+"dist": 36964,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 23,
+"dist": 35259,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n143": [
+{
+"routes": 10,
+"dist": 25789,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n280": [
+{
+"routes": 16,
+"dist": 46880,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:28"
+},
+{
+"routes": 17,
+"dist": 42839,
+"who": "Thibault Gagnaire--Peguet (Independent)",
+"ts": "2026/12/06 13:37:56"
+},
+{
+"routes": 17,
+"dist": 42901,
+"who": "Thibault Gagnaire--Peguet (Independent)",
+"ts": "2026/12/06 13:23:02"
+},
+{
+"routes": 17,
+"dist": 42967,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/27 13:47:41"
+},
+{
+"routes": 17,
+"dist": 42993,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:06:46"
+},
+{
+"routes": 17,
+"dist": 43161,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 17,
+"dist": 43314,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 17,
+"dist": 43315,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n613": [
+{
+"routes": 24,
+"dist": 33131,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/17 20:16:03"
+},
+{
+"routes": 24,
+"dist": 33142,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 15:06:31"
+},
+{
+"routes": 24,
+"dist": 33276,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 11:37:51"
+},
+{
+"routes": 24,
+"dist": 33280,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/25 09:35:11"
+},
+{
+"routes": 24,
+"dist": 33329,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/24 17:08:11"
+},
+{
+"routes": 24,
+"dist": 33453,
+"who": "inicial",
+"ts": "2026/11/24 04:53:25"
+},
+{
+"routes": 24,
+"dist": 33477,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 24,
+"dist": 33485,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 24,
+"dist": 33618,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n459": [
+{
+"routes": 23,
+"dist": 30242,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/12 11:48:42"
+},
+{
+"routes": 23,
+"dist": 30246,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 23,
+"dist": 30316,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/26 18:04:32"
+},
+{
+"routes": 23,
+"dist": 30320,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/16 19:27:59"
+},
+{
+"routes": 23,
+"dist": 30373,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 08:47:26"
+},
+{
+"routes": 23,
+"dist": 30376,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/14 07:43:43"
+},
+{
+"routes": 23,
+"dist": 30428,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 18:57:08"
+},
+{
+"routes": 23,
+"dist": 30472,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 14:22:45"
+},
+{
+"routes": 23,
+"dist": 30502,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 17:18:20"
+},
+{
+"routes": 23,
+"dist": 30574,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 23,
+"dist": 30591,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 23,
+"dist": 30603,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 23,
+"dist": 30637,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 23,
+"dist": 30660,
+"who": "inicial",
+"ts": "2026/11/10 13:10:35"
+},
+{
+"routes": 23,
+"dist": 30695,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 23,
+"dist": 30760,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 23,
+"dist": 30871,
+"who": "inicial",
+"ts": "2026/11/05 11:01:05"
+},
+{
+"routes": 23,
+"dist": 30947,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 23,
+"dist": 30996,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n200": [
+{
+"routes": 18,
+"dist": 33012,
+"who": "Mao Li (Individual)",
+"ts": "2026/11/23 17:19:42"
+},
+{
+"routes": 18,
+"dist": 33014,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n733": [
+{
+"routes": 24,
+"dist": 39450,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/24 08:26:14"
+},
+{
+"routes": 24,
+"dist": 39512,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 07:17:03"
+},
+{
+"routes": 24,
+"dist": 39568,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/21 12:58:24"
+},
+{
+"routes": 24,
+"dist": 39720,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 25,
+"dist": 38675,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 18:22:30"
+},
+{
+"routes": 25,
+"dist": 38687,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 25,
+"dist": 38712,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 25,
+"dist": 38725,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:41:50"
+},
+{
+"routes": 25,
+"dist": 38892,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:40:02"
+},
+{
+"routes": 25,
+"dist": 38933,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 25,
+"dist": 38970,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 25,
+"dist": 38985,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:42"
+},
+{
+"routes": 25,
+"dist": 38989,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 25,
+"dist": 39339,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 25,
+"dist": 39532,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 25,
+"dist": 39737,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n376": [
+{
+"routes": 5,
+"dist": 26333,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:28"
+},
+{
+"routes": 5,
+"dist": 26351,
+"who": "inicial",
+"ts": "2026/12/18 19:39:00"
+},
+{
+"routes": 5,
+"dist": 26355,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 14:28:33"
+},
+{
+"routes": 5,
+"dist": 26377,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 5,
+"dist": 26464,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 5,
+"dist": 26567,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 5,
+"dist": 26569,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n936": [
+{
+"routes": 19,
+"dist": 39671,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 19,
+"dist": 40442,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/12 11:48:42"
+},
+{
+"routes": 19,
+"dist": 40501,
+"who": "inicial",
+"ts": "2026/11/23 21:18:58"
+},
+{
+"routes": 19,
+"dist": 40519,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/17 10:07:06"
+},
+{
+"routes": 19,
+"dist": 40583,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/16 19:27:59"
+},
+{
+"routes": 19,
+"dist": 40748,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 19:59:57"
+},
+{
+"routes": 19,
+"dist": 40775,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 17:18:20"
+},
+{
+"routes": 19,
+"dist": 40885,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 19,
+"dist": 40981,
+"who": "inicial",
+"ts": "2026/11/12 05:48:54"
+},
+{
+"routes": 19,
+"dist": 41081,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 19,
+"dist": 41091,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 19,
+"dist": 41116,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 15:21:39"
+},
+{
+"routes": 19,
+"dist": 41269,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 19,
+"dist": 41325,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 19,
+"dist": 41383,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 19,
+"dist": 41454,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:47"
+},
+{
+"routes": 19,
+"dist": 41997,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 19,
+"dist": 42454,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 20,
+"dist": 41015,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n298": [
+{
+"routes": 17,
+"dist": 27758,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/11 12:21:01"
+},
+{
+"routes": 17,
+"dist": 27777,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n195": [
+{
+"routes": 21,
+"dist": 32836,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 14:26:36"
+},
+{
+"routes": 21,
+"dist": 32926,
+"who": "Inyoung Kim (RealtimeVisual)",
+"ts": "2026/12/22 12:22:56"
+},
+{
+"routes": 21,
+"dist": 32931,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/14 14:09:32"
+},
+{
+"routes": 21,
+"dist": 32942,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/17 17:52:41"
+},
+{
+"routes": 21,
+"dist": 32957,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n242": [
+{
+"routes": 16,
+"dist": 39652,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/27 13:47:32"
+},
+{
+"routes": 16,
+"dist": 39656,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n289": [
+{
+"routes": 7,
+"dist": 24552,
+"who": "inicial",
+"ts": "2026/11/04 16:19:25"
+},
+{
+"routes": 7,
+"dist": 24571,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 7,
+"dist": 24877,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n536": [
+{
+"routes": 55,
+"dist": 64985,
+"who": "Patrick Klein (None)",
+"ts": "2026/12/26 10:19:53"
+},
+{
+"routes": 55,
+"dist": 64993,
+"who": "Patrick Klein (None)",
+"ts": "2026/12/26 06:01:39"
+},
+{
+"routes": 55,
+"dist": 65013,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 55,
+"dist": 65061,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/13 01:53:39"
+},
+{
+"routes": 55,
+"dist": 65062,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 11:00:39"
+},
+{
+"routes": 55,
+"dist": 65142,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 02:33:29"
+},
+{
+"routes": 55,
+"dist": 65261,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 02:31:35"
+},
+{
+"routes": 55,
+"dist": 65269,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/20 09:14:39"
+},
+{
+"routes": 55,
+"dist": 65293,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/19 11:16:49"
+},
+{
+"routes": 55,
+"dist": 65305,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 55,
+"dist": 65310,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 23:39:24"
+},
+{
+"routes": 55,
+"dist": 65346,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 55,
+"dist": 65352,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 10:05:32"
+},
+{
+"routes": 55,
+"dist": 65656,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 57,
+"dist": 64316,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 57,
+"dist": 64369,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 58,
+"dist": 64338,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 58,
+"dist": 64413,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 58,
+"dist": 64534,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n1001": [
+{
+"routes": 35,
+"dist": 79542,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/22 14:36:08"
+},
+{
+"routes": 35,
+"dist": 79711,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/22 13:41:33"
+},
+{
+"routes": 35,
+"dist": 79713,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/22 12:57:23"
+},
+{
+"routes": 35,
+"dist": 79723,
+"who": "Inyoung Kim (RealtimeVisual)",
+"ts": "2026/12/22 12:22:51"
+},
+{
+"routes": 35,
+"dist": 80151,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/22 07:39:06"
+},
+{
+"routes": 35,
+"dist": 80152,
+"who": "Inyoung Kim (RealtimeVisual)",
+"ts": "2026/12/22 05:52:55"
+},
+{
+"routes": 36,
+"dist": 78650,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/21 17:11:10"
+},
+{
+"routes": 36,
+"dist": 78657,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/21 14:28:56"
+},
+{
+"routes": 36,
+"dist": 78753,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:28"
+},
+{
+"routes": 36,
+"dist": 78759,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/20 14:02:32"
+},
+{
+"routes": 36,
+"dist": 78766,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/20 01:58:38"
+},
+{
+"routes": 36,
+"dist": 78791,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/19 18:24:37"
+},
+{
+"routes": 36,
+"dist": 78794,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/19 13:08:00"
+},
+{
+"routes": 36,
+"dist": 78810,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/19 10:05:36"
+},
+{
+"routes": 36,
+"dist": 78830,
+"who": "Julien Darlay (Hexaly)",
+"ts": "2026/12/16 07:33:32"
+},
+{
+"routes": 36,
+"dist": 78845,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/15 02:50:11"
+},
+{
+"routes": 36,
+"dist": 78863,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/12 20:23:50"
+},
+{
+"routes": 36,
+"dist": 78917,
+"who": "inicial",
+"ts": "2026/12/12 17:58:46"
+},
+{
+"routes": 36,
+"dist": 78972,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/11 12:22:12"
+},
+{
+"routes": 36,
+"dist": 79049,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 36,
+"dist": 79094,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:37:46"
+},
+{
+"routes": 36,
+"dist": 79096,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/22 22:09:11"
+},
+{
+"routes": 36,
+"dist": 79098,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/22 02:16:15"
+},
+{
+"routes": 36,
+"dist": 79099,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/20 16:33:07"
+},
+{
+"routes": 36,
+"dist": 79100,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/20 11:34:21"
+},
+{
+"routes": 36,
+"dist": 79102,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/20 09:14:39"
+},
+{
+"routes": 36,
+"dist": 79104,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/16 19:27:59"
+},
+{
+"routes": 36,
+"dist": 79113,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 08:47:26"
+},
+{
+"routes": 36,
+"dist": 79119,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 18:57:08"
+},
+{
+"routes": 36,
+"dist": 79173,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 14:22:45"
+},
+{
+"routes": 36,
+"dist": 79180,
+"who": "Nilesh Patil & Prof. Rupesh Nasre (PACE Lab, Indian Institute of technology Madras)",
+"ts": "2026/11/13 10:49:18"
+},
+{
+"routes": 36,
+"dist": 79182,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 19:59:57"
+},
+{
+"routes": 36,
+"dist": 79228,
+"who": "inicial",
+"ts": "2026/11/12 17:34:09"
+},
+{
+"routes": 36,
+"dist": 79386,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 36,
+"dist": 79460,
+"who": "inicial",
+"ts": "2026/11/12 05:48:54"
+},
+{
+"routes": 36,
+"dist": 79664,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 36,
+"dist": 79683,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 36,
+"dist": 79691,
+"who": "inicial",
+"ts": "2026/11/11 17:10:14"
+},
+{
+"routes": 36,
+"dist": 79864,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 36,
+"dist": 79886,
+"who": "inicial",
+"ts": "2026/11/11 07:19:00"
+},
+{
+"routes": 36,
+"dist": 79920,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 36,
+"dist": 80028,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 36,
+"dist": 80152,
+"who": "inicial",
+"ts": "2026/11/10 18:13:04"
+},
+{
+"routes": 36,
+"dist": 80175,
+"who": "inicial",
+"ts": "2026/11/10 15:55:18"
+},
+{
+"routes": 36,
+"dist": 80178,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 36,
+"dist": 80903,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:46"
+},
+{
+"routes": 37,
+"dist": 79650,
+"who": "inicial",
+"ts": "2026/11/05 11:09:39"
+},
+{
+"routes": 37,
+"dist": 79658,
+"who": "inicial",
+"ts": "2026/11/04 16:19:25"
+},
+{
+"routes": 39,
+"dist": 80544,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 39,
+"dist": 80719,
+"who": "inicial",
+"ts": "2026/11/03 20:26:30"
+},
+{
+"routes": 39,
+"dist": 80803,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n766": [
+{
+"routes": 54,
+"dist": 123540,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/26 13:41:03"
+},
+{
+"routes": 54,
+"dist": 123554,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/26 09:03:14"
+},
+{
+"routes": 54,
+"dist": 123584,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/25 10:15:34"
+},
+{
+"routes": 54,
+"dist": 123843,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 14:26:52"
+},
+{
+"routes": 54,
+"dist": 123847,
+"who": "Moret Alexis (Daliesk)",
+"ts": "2026/12/24 10:38:44"
+},
+{
+"routes": 54,
+"dist": 123863,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 07:17:35"
+},
+{
+"routes": 54,
+"dist": 123864,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/21 05:47:14"
+},
+{
+"routes": 54,
+"dist": 123868,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/21 05:08:18"
+},
+{
+"routes": 54,
+"dist": 123942,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/21 04:05:14"
+},
+{
+"routes": 54,
+"dist": 123945,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/21 03:02:57"
+},
+{
+"routes": 54,
+"dist": 124254,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/21 04:53:50"
+},
+{
+"routes": 54,
+"dist": 124267,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 54,
+"dist": 124269,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:41:50"
+},
+{
+"routes": 54,
+"dist": 124274,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 54,
+"dist": 124429,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 54,
+"dist": 124642,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 54,
+"dist": 124660,
+"who": "inicial",
+"ts": "2026/11/11 07:19:00"
+},
+{
+"routes": 55,
+"dist": 124319,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 56,
+"dist": 123399,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 56,
+"dist": 123485,
+"who": "inicial",
+"ts": "2026/11/10 18:30:57"
+},
+{
+"routes": 56,
+"dist": 123488,
+"who": "inicial",
+"ts": "2026/11/10 15:55:18"
+},
+{
+"routes": 56,
+"dist": 123526,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:42"
+},
+{
+"routes": 56,
+"dist": 124345,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:07:23"
+},
+{
+"routes": 57,
+"dist": 123477,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 58,
+"dist": 123647,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 58,
+"dist": 123694,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 58,
+"dist": 123877,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n233": [
+{
+"routes": 14,
+"dist": 20697,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n957": [
+{
+"routes": 74,
+"dist": 88412,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 74,
+"dist": 88431,
+"who": "Julien Darlay (Hexaly)",
+"ts": "2026/12/16 07:33:32"
+},
+{
+"routes": 74,
+"dist": 88467,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/14 14:09:33"
+},
+{
+"routes": 74,
+"dist": 88488,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/13 01:53:39"
+},
+{
+"routes": 74,
+"dist": 88498,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/12 20:23:50"
+},
+{
+"routes": 74,
+"dist": 88504,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/11 12:24:17"
+},
+{
+"routes": 74,
+"dist": 88517,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/11 12:23:29"
+},
+{
+"routes": 74,
+"dist": 88526,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/11 12:22:12"
+},
+{
+"routes": 74,
+"dist": 88527,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 74,
+"dist": 88560,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:40:40"
+},
+{
+"routes": 74,
+"dist": 88576,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/22 22:09:11"
+},
+{
+"routes": 74,
+"dist": 88585,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/19 02:41:19"
+},
+{
+"routes": 74,
+"dist": 88609,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/18 19:15:52"
+},
+{
+"routes": 74,
+"dist": 88620,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/18 16:37:09"
+},
+{
+"routes": 74,
+"dist": 88621,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 74,
+"dist": 88692,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:41:50"
+},
+{
+"routes": 74,
+"dist": 88697,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:40:02"
+},
+{
+"routes": 74,
+"dist": 88713,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 74,
+"dist": 88718,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 15:21:39"
+},
+{
+"routes": 74,
+"dist": 88818,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 74,
+"dist": 88956,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 10:05:32"
+},
+{
+"routes": 74,
+"dist": 88981,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 74,
+"dist": 89000,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 75,
+"dist": 88730,
+"who": "inicial",
+"ts": "2026/11/10 18:30:57"
+},
+{
+"routes": 75,
+"dist": 88736,
+"who": "inicial",
+"ts": "2026/11/10 15:55:18"
+},
+{
+"routes": 75,
+"dist": 88738,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 75,
+"dist": 88806,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:47"
+},
+{
+"routes": 75,
+"dist": 88900,
+"who": "inicial",
+"ts": "2026/11/05 11:09:39"
+},
+{
+"routes": 75,
+"dist": 88965,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 75,
+"dist": 89137,
+"who": "inicial",
+"ts": "2026/11/03 21:23:39"
+},
+{
+"routes": 76,
+"dist": 90284,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n270": [
+{
+"routes": 18,
+"dist": 24690,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 18,
+"dist": 24709,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n344": [
+{
+"routes": 15,
+"dist": 24836,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/24 08:00:57"
+},
+{
+"routes": 15,
+"dist": 24866,
+"who": "Mao Li (Individual)",
+"ts": "2026/11/23 17:21:22"
+},
+{
+"routes": 15,
+"dist": 25000,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/17 10:07:06"
+},
+{
+"routes": 15,
+"dist": 25070,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 08:47:26"
+},
+{
+"routes": 16,
+"dist": 24376,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n172": [
+{
+"routes": 17,
+"dist": 22957,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n359": [
+{
+"routes": 18,
+"dist": 37020,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 20:12:04"
+},
+{
+"routes": 18,
+"dist": 37031,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/20 09:14:39"
+},
+{
+"routes": 18,
+"dist": 37043,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/19 11:16:49"
+},
+{
+"routes": 18,
+"dist": 37061,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:06:46"
+},
+{
+"routes": 18,
+"dist": 37089,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 18,
+"dist": 37099,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 20:10:40"
+},
+{
+"routes": 18,
+"dist": 37108,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 18:03:28"
+},
+{
+"routes": 18,
+"dist": 37117,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n266": [
+{
+"routes": 21,
+"dist": 36454,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 11:38:22"
+},
+{
+"routes": 21,
+"dist": 36455,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n134": [
+{
+"routes": 3,
+"dist": 6665,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n317": [
+{
+"routes": 22,
+"dist": 45201,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/26 05:03:15"
+},
+{
+"routes": 22,
+"dist": 45235,
+"who": "inicial",
+"ts": "2026/11/04 16:19:25"
+},
+{
+"routes": 22,
+"dist": 45253,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n856": [
+{
+"routes": 48,
+"dist": 63265,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/25 10:16:31"
+},
+{
+"routes": 48,
+"dist": 63288,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/25 02:03:04"
+},
+{
+"routes": 48,
+"dist": 63299,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/25 00:02:02"
+},
+{
+"routes": 48,
+"dist": 63304,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 20:02:53"
+},
+{
+"routes": 48,
+"dist": 63329,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 16:29:41"
+},
+{
+"routes": 48,
+"dist": 63344,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 11:06:54"
+},
+{
+"routes": 48,
+"dist": 63345,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 07:18:19"
+},
+{
+"routes": 48,
+"dist": 63404,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 48,
+"dist": 63527,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/13 14:48:39"
+},
+{
+"routes": 48,
+"dist": 63529,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/13 01:53:39"
+},
+{
+"routes": 48,
+"dist": 63536,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 16:19:29"
+},
+{
+"routes": 48,
+"dist": 63541,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/22 22:09:11"
+},
+{
+"routes": 48,
+"dist": 63562,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/17 17:52:41"
+},
+{
+"routes": 48,
+"dist": 63596,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/17 10:07:06"
+},
+{
+"routes": 48,
+"dist": 63614,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 08:47:26"
+},
+{
+"routes": 48,
+"dist": 63623,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/14 07:43:43"
+},
+{
+"routes": 48,
+"dist": 63640,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 05:14:58"
+},
+{
+"routes": 48,
+"dist": 63693,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 22:56:36"
+},
+{
+"routes": 48,
+"dist": 63739,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 19:59:57"
+},
+{
+"routes": 48,
+"dist": 63750,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 17:18:20"
+},
+{
+"routes": 48,
+"dist": 63772,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 48,
+"dist": 63793,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 15:21:39"
+},
+{
+"routes": 48,
+"dist": 63816,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 48,
+"dist": 63817,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 48,
+"dist": 63858,
+"who": "inicial",
+"ts": "2026/11/10 18:54:39"
+},
+{
+"routes": 48,
+"dist": 63864,
+"who": "inicial",
+"ts": "2026/11/10 18:30:57"
+},
+{
+"routes": 48,
+"dist": 63869,
+"who": "inicial",
+"ts": "2026/11/10 18:13:04"
+},
+{
+"routes": 48,
+"dist": 63871,
+"who": "inicial",
+"ts": "2026/11/10 15:55:18"
+},
+{
+"routes": 48,
+"dist": 63946,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 48,
+"dist": 64129,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:47"
+},
+{
+"routes": 48,
+"dist": 64227,
+"who": "inicial",
+"ts": "2026/11/05 11:09:39"
+},
+{
+"routes": 48,
+"dist": 64266,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 48,
+"dist": 64369,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 48,
+"dist": 64432,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n186": [
+{
+"routes": 11,
+"dist": 29269,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n261": [
+{
+"routes": 15,
+"dist": 42820,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n167": [
+{
+"routes": 11,
+"dist": 24292,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/25 22:24:01"
+},
+{
+"routes": 11,
+"dist": 24293,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n247": [
+{
+"routes": 12,
+"dist": 16367,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:47:28"
+},
+{
+"routes": 12,
+"dist": 16401,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 12,
+"dist": 16425,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 12,
+"dist": 16431,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n351": [
+{
+"routes": 22,
+"dist": 26501,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 22,
+"dist": 26550,
+"who": "inicial",
+"ts": "2026/11/10 18:30:57"
+},
+{
+"routes": 22,
+"dist": 26557,
+"who": "inicial",
+"ts": "2026/11/10 13:10:35"
+},
+{
+"routes": 22,
+"dist": 26564,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 22,
+"dist": 26590,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:06:46"
+},
+{
+"routes": 22,
+"dist": 26665,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 22,
+"dist": 26673,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n524": [
+{
+"routes": 23,
+"dist": 46948,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 24,
+"dist": 43820,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/26 17:19:36"
+},
+{
+"routes": 24,
+"dist": 43918,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:42:56"
+},
+{
+"routes": 24,
+"dist": 43981,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/25 22:24:01"
+},
+{
+"routes": 24,
+"dist": 44114,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/25 18:04:01"
+},
+{
+"routes": 24,
+"dist": 44149,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/25 14:14:08"
+},
+{
+"routes": 24,
+"dist": 44229,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/17 10:07:06"
+},
+{
+"routes": 24,
+"dist": 44232,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 05:14:58"
+},
+{
+"routes": 24,
+"dist": 44257,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 22:56:36"
+},
+{
+"routes": 24,
+"dist": 44294,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 19:59:57"
+},
+{
+"routes": 24,
+"dist": 44338,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 24,
+"dist": 44447,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 24,
+"dist": 44470,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 24,
+"dist": 44474,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n979": [
+{
+"routes": 85,
+"dist": 208858,
+"who": "Moret Alexis (Daliesk)",
+"ts": "2026/12/24 10:38:44"
+},
+{
+"routes": 85,
+"dist": 208898,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/22 23:04:17"
+},
+{
+"routes": 85,
+"dist": 208948,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/22 14:36:24"
+},
+{
+"routes": 85,
+"dist": 208962,
+"who": "Inyoung Kim (RealtimeVisual)",
+"ts": "2026/12/22 12:23:01"
+},
+{
+"routes": 85,
+"dist": 208978,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/13 14:48:39"
+},
+{
+"routes": 85,
+"dist": 208984,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/12 20:23:50"
+},
+{
+"routes": 85,
+"dist": 208996,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/08 06:12:31"
+},
+{
+"routes": 85,
+"dist": 208999,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/17 17:52:41"
+},
+{
+"routes": 85,
+"dist": 209041,
+"who": "Nilesh Patil & Prof. Rupesh Nasre (PACE Lab, Indian Institute of technology Madras)",
+"ts": "2026/11/13 10:47:54"
+},
+{
+"routes": 85,
+"dist": 209045,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 19:59:57"
+},
+{
+"routes": 85,
+"dist": 209125,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 17:01:33"
+},
+{
+"routes": 85,
+"dist": 209166,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 85,
+"dist": 209187,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:41:50"
+},
+{
+"routes": 85,
+"dist": 209298,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:40:02"
+},
+{
+"routes": 85,
+"dist": 209322,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 85,
+"dist": 209325,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 85,
+"dist": 209381,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 85,
+"dist": 209654,
+"who": "inicial",
+"ts": "2026/11/11 07:19:00"
+},
+{
+"routes": 86,
+"dist": 210418,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 86,
+"dist": 210422,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 86,
+"dist": 210447,
+"who": "inicial",
+"ts": "2026/11/10 15:55:18"
+},
+{
+"routes": 86,
+"dist": 210549,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 86,
+"dist": 211537,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:07:23"
+},
+{
+"routes": 86,
+"dist": 211996,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:47"
+},
+{
+"routes": 86,
+"dist": 212666,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 18:03:28"
+},
+{
+"routes": 89,
+"dist": 209729,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 89,
+"dist": 209914,
+"who": "inicial",
+"ts": "2026/11/03 21:23:39"
+},
+{
+"routes": 89,
+"dist": 209992,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n384": [
+{
+"routes": 16,
+"dist": 34619,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/26 20:50:30"
+},
+{
+"routes": 16,
+"dist": 34621,
+"who": "Zhang Yu (Beihang University)",
+"ts": "2026/11/26 09:44:01"
+},
+{
+"routes": 16,
+"dist": 34649,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/16 19:27:59"
+},
+{
+"routes": 16,
+"dist": 34765,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 19:59:57"
+},
+{
+"routes": 16,
+"dist": 34770,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 16,
+"dist": 34865,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 16,
+"dist": 34969,
+"who": "inicial",
+"ts": "2026/11/04 16:19:25"
+},
+{
+"routes": 16,
+"dist": 34990,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 17,
+"dist": 33519,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n327": [
+{
+"routes": 17,
+"dist": 29362,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/19 18:24:37"
+},
+{
+"routes": 17,
+"dist": 29398,
+"who": "inicial",
+"ts": "2026/12/18 19:39:00"
+},
+{
+"routes": 17,
+"dist": 29409,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/27 01:43:50"
+},
+{
+"routes": 17,
+"dist": 29512,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/22 22:09:11"
+},
+{
+"routes": 17,
+"dist": 29516,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 17,
+"dist": 29536,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n181": [
+{
+"routes": 9,
+"dist": 15418,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n148": [
+{
+"routes": 7,
+"dist": 19744,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n176": [
+{
+"routes": 11,
+"dist": 32558,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n190": [
+{
+"routes": 9,
+"dist": 19913,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/08 14:12:00"
+},
+{
+"routes": 9,
+"dist": 19915,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n837": [
+{
+"routes": 49,
+"dist": 83705,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/26 05:01:02"
+},
+{
+"routes": 49,
+"dist": 83712,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/25 10:16:12"
+},
+{
+"routes": 49,
+"dist": 83747,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/15 11:30:49"
+},
+{
+"routes": 49,
+"dist": 83755,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/15 11:29:59"
+},
+{
+"routes": 49,
+"dist": 83798,
+"who": "inicial",
+"ts": "2026/11/22 23:52:08"
+},
+{
+"routes": 49,
+"dist": 83805,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/22 22:09:11"
+},
+{
+"routes": 49,
+"dist": 83817,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/18 20:46:41"
+},
+{
+"routes": 49,
+"dist": 83860,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/18 16:37:09"
+},
+{
+"routes": 49,
+"dist": 83939,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/17 20:29:36"
+},
+{
+"routes": 49,
+"dist": 83953,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 49,
+"dist": 83966,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 49,
+"dist": 83982,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 15:21:39"
+},
+{
+"routes": 49,
+"dist": 83990,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 49,
+"dist": 84008,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 10:05:32"
+},
+{
+"routes": 49,
+"dist": 84016,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 49,
+"dist": 84019,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 49,
+"dist": 84128,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 49,
+"dist": 84253,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:47"
+},
+{
+"routes": 49,
+"dist": 84436,
+"who": "inicial",
+"ts": "2026/11/05 11:09:39"
+},
+{
+"routes": 49,
+"dist": 84452,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 49,
+"dist": 84586,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 49,
+"dist": 84625,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n411": [
+{
+"routes": 10,
+"dist": 15574,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n322": [
+{
+"routes": 14,
+"dist": 21329,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 14,
+"dist": 21339,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:06:46"
+},
+{
+"routes": 14,
+"dist": 21347,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n429": [
+{
+"routes": 15,
+"dist": 34354,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/26 19:01:32"
+},
+{
+"routes": 15,
+"dist": 34360,
+"who": "Miroslaw (Hitachi Energy)",
+"ts": "2026/12/26 18:13:18"
+},
+{
+"routes": 15,
+"dist": 34422,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 08:47:26"
+},
+{
+"routes": 15,
+"dist": 34518,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 05:14:58"
+},
+{
+"routes": 15,
+"dist": 34519,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 15,
+"dist": 34596,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 15,
+"dist": 34602,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 15,
+"dist": 34671,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n449": [
+{
+"routes": 23,
+"dist": 55172,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 23,
+"dist": 55176,
+"who": "Mao Li (Individual)",
+"ts": "2026/11/23 17:22:36"
+},
+{
+"routes": 23,
+"dist": 55344,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/21 18:14:35"
+},
+{
+"routes": 23,
+"dist": 55425,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/21 13:53:03"
+},
+{
+"routes": 23,
+"dist": 55432,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/17 10:07:06"
+},
+{
+"routes": 23,
+"dist": 55444,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 23,
+"dist": 55464,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 23,
+"dist": 55623,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 15:21:39"
+},
+{
+"routes": 23,
+"dist": 55634,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 23,
+"dist": 55768,
+"who": "inicial",
+"ts": "2026/11/11 07:19:00"
+},
+{
+"routes": 24,
+"dist": 55511,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 24,
+"dist": 55560,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 24,
+"dist": 55601,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 24,
+"dist": 55610,
+"who": "inicial",
+"ts": "2026/11/05 11:01:05"
+},
+{
+"routes": 24,
+"dist": 55648,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 24,
+"dist": 55684,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 24,
+"dist": 55839,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n801": [
+{
+"routes": 50,
+"dist": 92922,
+"who": "Wen Wang (HoHai University)",
+"ts": "2026/12/25 16:15:21"
+},
+{
+"routes": 50,
+"dist": 92939,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/25 10:15:53"
+},
+{
+"routes": 50,
+"dist": 92975,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/25 03:08:18"
+},
+{
+"routes": 50,
+"dist": 92983,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/25 02:02:44"
+},
+{
+"routes": 50,
+"dist": 92991,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/25 00:01:44"
+},
+{
+"routes": 50,
+"dist": 93016,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 07:17:59"
+},
+{
+"routes": 50,
+"dist": 93017,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 50,
+"dist": 93092,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/20 01:58:38"
+},
+{
+"routes": 50,
+"dist": 93109,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/19 10:05:36"
+},
+{
+"routes": 50,
+"dist": 93134,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/16 11:21:10"
+},
+{
+"routes": 50,
+"dist": 93152,
+"who": "Julien Darlay (Hexaly)",
+"ts": "2026/12/16 07:33:32"
+},
+{
+"routes": 50,
+"dist": 93162,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 21:18:47"
+},
+{
+"routes": 50,
+"dist": 93169,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 19:59:15"
+},
+{
+"routes": 50,
+"dist": 93173,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/10 11:17:11"
+},
+{
+"routes": 50,
+"dist": 93174,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 18:21:40"
+},
+{
+"routes": 50,
+"dist": 93181,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/16 19:27:59"
+},
+{
+"routes": 50,
+"dist": 93195,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 22:56:36"
+},
+{
+"routes": 50,
+"dist": 93197,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 17:18:20"
+},
+{
+"routes": 50,
+"dist": 93219,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 17:01:33"
+},
+{
+"routes": 50,
+"dist": 93222,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 50,
+"dist": 93249,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 50,
+"dist": 93271,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 50,
+"dist": 93329,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 50,
+"dist": 93333,
+"who": "inicial",
+"ts": "2026/11/10 18:30:57"
+},
+{
+"routes": 50,
+"dist": 93335,
+"who": "inicial",
+"ts": "2026/11/10 15:55:18"
+},
+{
+"routes": 50,
+"dist": 93337,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 50,
+"dist": 93358,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:07:23"
+},
+{
+"routes": 50,
+"dist": 93366,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:46"
+},
+{
+"routes": 50,
+"dist": 93510,
+"who": "inicial",
+"ts": "2026/11/05 11:09:39"
+},
+{
+"routes": 50,
+"dist": 93548,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 50,
+"dist": 93666,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 50,
+"dist": 93955,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n393": [
+{
+"routes": 32,
+"dist": 40896,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/25 10:15:10"
+},
+{
+"routes": 32,
+"dist": 40899,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/22 00:05:57"
+},
+{
+"routes": 32,
+"dist": 41112,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 32,
+"dist": 41131,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 32,
+"dist": 41348,
+"who": "inicial",
+"ts": "2026/11/11 07:19:00"
+},
+{
+"routes": 33,
+"dist": 39896,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 33,
+"dist": 39911,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 33,
+"dist": 39962,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n783": [
+{
+"routes": 5,
+"dist": 44893,
+"who": "Miroslaw (Hitachi Energy)",
+"ts": "2026/12/25 21:11:11"
+},
+{
+"routes": 5,
+"dist": 45028,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 6,
+"dist": 40692,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/16 23:42:33"
+},
+{
+"routes": 6,
+"dist": 40707,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/14 01:52:49"
+},
+{
+"routes": 6,
+"dist": 40753,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 18:21:40"
+},
+{
+"routes": 6,
+"dist": 40821,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 14:04:09"
+},
+{
+"routes": 6,
+"dist": 40851,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 13:56:14"
+},
+{
+"routes": 6,
+"dist": 40923,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 6,
+"dist": 40956,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 6,
+"dist": 40960,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 6,
+"dist": 41535,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 18:03:28"
+},
+{
+"routes": 6,
+"dist": 42855,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 6,
+"dist": 43505,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 6,
+"dist": 43636,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n313": [
+{
+"routes": 5,
+"dist": 22366,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/18 12:01:01"
+},
+{
+"routes": 5,
+"dist": 22370,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/17 20:29:35"
+},
+{
+"routes": 5,
+"dist": 22388,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n125": [
+{
+"routes": 41,
+"dist": 81129,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n331": [
+{
+"routes": 24,
+"dist": 51854,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/26 14:47:48"
+},
+{
+"routes": 24,
+"dist": 51877,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:44:55"
+},
+{
+"routes": 24,
+"dist": 51914,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 19:59:57"
+},
+{
+"routes": 24,
+"dist": 51920,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 10:05:32"
+},
+{
+"routes": 24,
+"dist": 52091,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 24,
+"dist": 52122,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 24,
+"dist": 52125,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 24,
+"dist": 52156,
+"who": "inicial",
+"ts": "2026/11/05 10:08:40"
+},
+{
+"routes": 24,
+"dist": 52232,
+"who": "inicial",
+"ts": "2026/11/04 16:19:25"
+},
+{
+"routes": 24,
+"dist": 52473,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 24,
+"dist": 52495,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n876": [
+{
+"routes": 44,
+"dist": 82260,
+"who": "Wen Wang (HoHai University)",
+"ts": "2026/12/26 02:40:41"
+},
+{
+"routes": 44,
+"dist": 82262,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/25 17:06:08"
+},
+{
+"routes": 44,
+"dist": 82264,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/22 23:04:17"
+},
+{
+"routes": 44,
+"dist": 82265,
+"who": "martin (Vepathos)",
+"ts": "2026/12/22 15:30:15"
+},
+{
+"routes": 44,
+"dist": 82266,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/21 13:14:15"
+},
+{
+"routes": 44,
+"dist": 82269,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 44,
+"dist": 82281,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/21 05:08:18"
+},
+{
+"routes": 44,
+"dist": 82303,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/19 18:24:37"
+},
+{
+"routes": 44,
+"dist": 82310,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/19 13:08:00"
+},
+{
+"routes": 44,
+"dist": 82321,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/19 10:05:36"
+},
+{
+"routes": 44,
+"dist": 82331,
+"who": "Julien Darlay (Hexaly)",
+"ts": "2026/12/16 07:33:32"
+},
+{
+"routes": 44,
+"dist": 82338,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 18:03:35"
+},
+{
+"routes": 44,
+"dist": 82339,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 44,
+"dist": 82345,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/08 06:12:31"
+},
+{
+"routes": 44,
+"dist": 82352,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/27 06:22:22"
+},
+{
+"routes": 44,
+"dist": 82355,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:41:43"
+},
+{
+"routes": 44,
+"dist": 82356,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/25 09:35:11"
+},
+{
+"routes": 44,
+"dist": 82360,
+"who": "inicial",
+"ts": "2026/11/23 19:51:51"
+},
+{
+"routes": 44,
+"dist": 82368,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/21 04:54:27"
+},
+{
+"routes": 44,
+"dist": 82371,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/19 11:16:49"
+},
+{
+"routes": 44,
+"dist": 82384,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/18 16:37:09"
+},
+{
+"routes": 44,
+"dist": 82402,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/16 21:21:06"
+},
+{
+"routes": 44,
+"dist": 82483,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 19:59:57"
+},
+{
+"routes": 44,
+"dist": 82497,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 17:18:20"
+},
+{
+"routes": 44,
+"dist": 82506,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 44,
+"dist": 82508,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:41:50"
+},
+{
+"routes": 44,
+"dist": 82519,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 44,
+"dist": 82572,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 15:21:39"
+},
+{
+"routes": 44,
+"dist": 82625,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 44,
+"dist": 82660,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 10:05:32"
+},
+{
+"routes": 44,
+"dist": 82723,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 44,
+"dist": 82776,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 44,
+"dist": 82887,
+"who": "inicial",
+"ts": "2026/11/10 18:54:39"
+},
+{
+"routes": 44,
+"dist": 82895,
+"who": "inicial",
+"ts": "2026/11/10 18:30:57"
+},
+{
+"routes": 44,
+"dist": 82908,
+"who": "inicial",
+"ts": "2026/11/10 18:13:04"
+},
+{
+"routes": 44,
+"dist": 82920,
+"who": "inicial",
+"ts": "2026/11/10 15:55:18"
+},
+{
+"routes": 44,
+"dist": 82932,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 44,
+"dist": 83408,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:07:23"
+},
+{
+"routes": 44,
+"dist": 83491,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:47"
+},
+{
+"routes": 44,
+"dist": 84230,
+"who": "inicial",
+"ts": "2026/11/05 11:09:39"
+},
+{
+"routes": 44,
+"dist": 84358,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 44,
+"dist": 85127,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 44,
+"dist": 85707,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n641": [
+{
+"routes": 10,
+"dist": 36195,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/26 19:01:32"
+},
+{
+"routes": 10,
+"dist": 36318,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/26 17:15:14"
+},
+{
+"routes": 10,
+"dist": 36323,
+"who": "Patrick Klein (None)",
+"ts": "2026/12/26 10:19:53"
+},
+{
+"routes": 10,
+"dist": 36342,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/26 09:02:46"
+},
+{
+"routes": 10,
+"dist": 36418,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/25 22:40:24"
+},
+{
+"routes": 10,
+"dist": 36419,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/23 13:50:22"
+},
+{
+"routes": 10,
+"dist": 36456,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 14:28:33"
+},
+{
+"routes": 10,
+"dist": 36459,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 10,
+"dist": 36625,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 10,
+"dist": 36653,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 10,
+"dist": 36786,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n627": [
+{
+"routes": 17,
+"dist": 40991,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 17,
+"dist": 41008,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 14:28:53"
+},
+{
+"routes": 17,
+"dist": 41019,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 00:38:38"
+},
+{
+"routes": 17,
+"dist": 41028,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/17 20:16:03"
+},
+{
+"routes": 17,
+"dist": 41029,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/14 18:08:33"
+},
+{
+"routes": 17,
+"dist": 41055,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/14 14:09:33"
+},
+{
+"routes": 17,
+"dist": 41139,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 11:00:19"
+},
+{
+"routes": 17,
+"dist": 41249,
+"who": "inicial",
+"ts": "2026/11/23 19:52:26"
+},
+{
+"routes": 17,
+"dist": 41250,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/16 19:27:59"
+},
+{
+"routes": 17,
+"dist": 41252,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 18:57:08"
+},
+{
+"routes": 17,
+"dist": 41253,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 17,
+"dist": 41256,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 10:05:32"
+},
+{
+"routes": 17,
+"dist": 41265,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 17,
+"dist": 41274,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 17,
+"dist": 41284,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 17,
+"dist": 41290,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:07:23"
+},
+{
+"routes": 17,
+"dist": 41449,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 17,
+"dist": 41451,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 17,
+"dist": 41499,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 17,
+"dist": 41518,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n586": [
+{
+"routes": 29,
+"dist": 57774,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 29,
+"dist": 58097,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/21 05:08:18"
+},
+{
+"routes": 29,
+"dist": 58115,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/19 13:08:00"
+},
+{
+"routes": 29,
+"dist": 58139,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/19 02:42:43"
+},
+{
+"routes": 29,
+"dist": 59106,
+"who": "inicial",
+"ts": "2026/12/18 19:39:00"
+},
+{
+"routes": 30,
+"dist": 55846,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/17 10:07:06"
+},
+{
+"routes": 30,
+"dist": 55904,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 08:47:26"
+},
+{
+"routes": 30,
+"dist": 55912,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 01:54:33"
+},
+{
+"routes": 30,
+"dist": 55937,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 22:13:43"
+},
+{
+"routes": 30,
+"dist": 55946,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 18:57:08"
+},
+{
+"routes": 30,
+"dist": 55951,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 11:54:22"
+},
+{
+"routes": 30,
+"dist": 55954,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 19:59:57"
+},
+{
+"routes": 30,
+"dist": 55962,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 17:18:20"
+},
+{
+"routes": 30,
+"dist": 56001,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 30,
+"dist": 56025,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 30,
+"dist": 56061,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 30,
+"dist": 56111,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 30,
+"dist": 56121,
+"who": "inicial",
+"ts": "2026/11/10 13:10:35"
+},
+{
+"routes": 30,
+"dist": 56130,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 30,
+"dist": 56256,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:06:46"
+},
+{
+"routes": 30,
+"dist": 56280,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 30,
+"dist": 56308,
+"who": "inicial",
+"ts": "2026/11/05 11:01:05"
+},
+{
+"routes": 30,
+"dist": 56318,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 30,
+"dist": 56364,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 30,
+"dist": 56383,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n308": [
+{
+"routes": 9,
+"dist": 26953,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 22:21:08"
+},
+{
+"routes": 9,
+"dist": 27168,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:45:23"
+},
+{
+"routes": 9,
+"dist": 27174,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/23 06:01:52"
+},
+{
+"routes": 9,
+"dist": 27180,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/22 04:48:28"
+},
+{
+"routes": 9,
+"dist": 27185,
+"who": "inicial",
+"ts": "2026/11/05 10:05:32"
+},
+{
+"routes": 9,
+"dist": 27190,
+"who": "inicial",
+"ts": "2026/11/04 16:19:25"
+},
+{
+"routes": 9,
+"dist": 27191,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 9,
+"dist": 27207,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n716": [
+{
+"routes": 58,
+"dist": 86069,
+"who": "Julien Darlay (Hexaly)",
+"ts": "2026/12/16 07:33:32"
+},
+{
+"routes": 58,
+"dist": 86070,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/15 16:37:55"
+},
+{
+"routes": 58,
+"dist": 86071,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/15 11:29:59"
+},
+{
+"routes": 58,
+"dist": 86076,
+"who": "inicial",
+"ts": "2026/11/23 21:18:35"
+},
+{
+"routes": 58,
+"dist": 86084,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 58,
+"dist": 86086,
+"who": "inicial",
+"ts": "2026/11/11 07:19:00"
+},
+{
+"routes": 58,
+"dist": 86091,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 58,
+"dist": 86193,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 58,
+"dist": 86196,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:42"
+},
+{
+"routes": 58,
+"dist": 86207,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 59,
+"dist": 85895,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 59,
+"dist": 85912,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 59,
+"dist": 85970,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n916": [
+{
+"routes": 19,
+"dist": 46923,
+"who": "inicial",
+"ts": "2026/12/26 23:14:56"
+},
+{
+"routes": 19,
+"dist": 46938,
+"who": "Wen Wang (HoHai University)",
+"ts": "2026/12/25 16:15:21"
+},
+{
+"routes": 19,
+"dist": 46942,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 14:35:57"
+},
+{
+"routes": 19,
+"dist": 46993,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 11:07:13"
+},
+{
+"routes": 19,
+"dist": 46999,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 10:41:29"
+},
+{
+"routes": 19,
+"dist": 47035,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/23 21:21:48"
+},
+{
+"routes": 19,
+"dist": 47054,
+"who": "martin (Vepathos)",
+"ts": "2026/12/22 15:17:47"
+},
+{
+"routes": 19,
+"dist": 47056,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/22 13:29:22"
+},
+{
+"routes": 19,
+"dist": 47088,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/22 12:55:27"
+},
+{
+"routes": 19,
+"dist": 47090,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/22 07:05:07"
+},
+{
+"routes": 19,
+"dist": 47151,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/21 21:34:30"
+},
+{
+"routes": 19,
+"dist": 47211,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 19,
+"dist": 47478,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/20 14:02:32"
+},
+{
+"routes": 19,
+"dist": 47481,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/17 20:16:04"
+},
+{
+"routes": 19,
+"dist": 47482,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/17 12:57:25"
+},
+{
+"routes": 19,
+"dist": 47507,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/16 23:42:33"
+},
+{
+"routes": 19,
+"dist": 47509,
+"who": "Julien Darlay (Hexaly)",
+"ts": "2026/12/16 07:33:32"
+},
+{
+"routes": 19,
+"dist": 47510,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/15 11:29:59"
+},
+{
+"routes": 19,
+"dist": 47511,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/12 11:48:42"
+},
+{
+"routes": 19,
+"dist": 47523,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 19,
+"dist": 47613,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:41:28"
+},
+{
+"routes": 19,
+"dist": 47676,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/23 10:36:19"
+},
+{
+"routes": 19,
+"dist": 47706,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 19,
+"dist": 47782,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 19,
+"dist": 47791,
+"who": "inicial",
+"ts": "2026/11/10 15:55:18"
+},
+{
+"routes": 19,
+"dist": 47798,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 19,
+"dist": 47977,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:47"
+},
+{
+"routes": 19,
+"dist": 48206,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 19,
+"dist": 48209,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n513": [
+{
+"routes": 35,
+"dist": 38370,
+"who": "Wen Wang (HoHai University)",
+"ts": "2026/12/25 16:15:21"
+},
+{
+"routes": 35,
+"dist": 38377,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/23 22:39:02"
+},
+{
+"routes": 35,
+"dist": 38381,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/23 21:10:20"
+},
+{
+"routes": 35,
+"dist": 38384,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:43:33"
+},
+{
+"routes": 35,
+"dist": 38402,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 23:39:24"
+},
+{
+"routes": 35,
+"dist": 38418,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 35,
+"dist": 38420,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 35,
+"dist": 38455,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 35,
+"dist": 38460,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 35,
+"dist": 38527,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 18:03:28"
+},
+{
+"routes": 35,
+"dist": 38588,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 11:50:32"
+},
+{
+"routes": 35,
+"dist": 38705,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n129": [
+{
+"routes": 11,
+"dist": 22347,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n275": [
+{
+"routes": 7,
+"dist": 12657,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n819": [
+{
+"routes": 46,
+"dist": 61130,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/26 13:41:03"
+},
+{
+"routes": 46,
+"dist": 61137,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/26 09:03:37"
+},
+{
+"routes": 46,
+"dist": 61182,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 46,
+"dist": 61207,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 18:36:41"
+},
+{
+"routes": 46,
+"dist": 61239,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/18 16:54:19"
+},
+{
+"routes": 46,
+"dist": 61301,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 14:37:40"
+},
+{
+"routes": 46,
+"dist": 61305,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/18 13:47:32"
+},
+{
+"routes": 46,
+"dist": 61779,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/08 06:12:31"
+},
+{
+"routes": 46,
+"dist": 61786,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/27 06:22:22"
+},
+{
+"routes": 46,
+"dist": 61817,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:42:29"
+},
+{
+"routes": 46,
+"dist": 61824,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/17 10:07:06"
+},
+{
+"routes": 46,
+"dist": 61826,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/16 19:27:59"
+},
+{
+"routes": 46,
+"dist": 61992,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 11:54:22"
+},
+{
+"routes": 46,
+"dist": 62018,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 19:59:57"
+},
+{
+"routes": 46,
+"dist": 62022,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 46,
+"dist": 62123,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 46,
+"dist": 62149,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:47"
+},
+{
+"routes": 46,
+"dist": 62237,
+"who": "inicial",
+"ts": "2026/11/05 11:09:39"
+},
+{
+"routes": 46,
+"dist": 62260,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 46,
+"dist": 63175,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 47,
+"dist": 62364,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n101": [
+{
+"routes": 9,
+"dist": 14427,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n439": [
+{
+"routes": 18,
+"dist": 32598,
+"who": "inicial",
+"ts": "2026/12/26 20:54:13"
+},
+{
+"routes": 18,
+"dist": 32605,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/25 00:01:21"
+},
+{
+"routes": 18,
+"dist": 32623,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 14:26:52"
+},
+{
+"routes": 18,
+"dist": 32640,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 12:43:37"
+},
+{
+"routes": 18,
+"dist": 32656,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/12 03:23:32"
+},
+{
+"routes": 18,
+"dist": 32660,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 18,
+"dist": 32744,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/08 12:07:26"
+},
+{
+"routes": 18,
+"dist": 32752,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/27 00:20:26"
+},
+{
+"routes": 18,
+"dist": 32778,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/22 22:09:11"
+},
+{
+"routes": 18,
+"dist": 32779,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 18,
+"dist": 32798,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 18,
+"dist": 32812,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 10:05:32"
+},
+{
+"routes": 18,
+"dist": 32831,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 18,
+"dist": 32836,
+"who": "inicial",
+"ts": "2026/11/05 10:08:57"
+},
+{
+"routes": 18,
+"dist": 32851,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 18,
+"dist": 32857,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 18,
+"dist": 32862,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n367": [
+{
+"routes": 27,
+"dist": 36447,
+"who": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+"ts": "2026/11/26 06:44:09"
+},
+{
+"routes": 27,
+"dist": 36500,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 27,
+"dist": 36535,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 11:51:15"
+},
+{
+"routes": 27,
+"dist": 36537,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n655": [
+{
+"routes": 29,
+"dist": 37578,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/22 23:04:17"
+},
+{
+"routes": 29,
+"dist": 37589,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 18:36:41"
+},
+{
+"routes": 29,
+"dist": 37591,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/18 17:00:43"
+},
+{
+"routes": 29,
+"dist": 37602,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/18 15:56:23"
+},
+{
+"routes": 29,
+"dist": 37643,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 14:56:23"
+},
+{
+"routes": 29,
+"dist": 37666,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 14:28:53"
+},
+{
+"routes": 29,
+"dist": 37703,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/18 13:48:05"
+},
+{
+"routes": 29,
+"dist": 37792,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 00:38:38"
+},
+{
+"routes": 29,
+"dist": 37858,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/17 20:16:03"
+},
+{
+"routes": 29,
+"dist": 37908,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/17 14:11:33"
+},
+{
+"routes": 29,
+"dist": 37913,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/17 12:57:25"
+},
+{
+"routes": 29,
+"dist": 38032,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/17 09:46:09"
+},
+{
+"routes": 29,
+"dist": 38151,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/17 07:10:02"
+},
+{
+"routes": 29,
+"dist": 38683,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/17 07:05:23"
+},
+{
+"routes": 29,
+"dist": 39757,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/17 06:36:18"
+},
+{
+"routes": 30,
+"dist": 36434,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/16 23:42:33"
+},
+{
+"routes": 30,
+"dist": 36450,
+"who": "Julien Darlay (Hexaly)",
+"ts": "2026/12/16 07:33:32"
+},
+{
+"routes": 30,
+"dist": 36455,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/12 20:23:50"
+},
+{
+"routes": 30,
+"dist": 36469,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 30,
+"dist": 36492,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:41:50"
+},
+{
+"routes": 30,
+"dist": 36599,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:40:02"
+},
+{
+"routes": 30,
+"dist": 36632,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 30,
+"dist": 36637,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 30,
+"dist": 36690,
+"who": "inicial",
+"ts": "2026/11/11 07:19:00"
+},
+{
+"routes": 30,
+"dist": 36810,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 31,
+"dist": 36417,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 31,
+"dist": 36419,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 31,
+"dist": 36537,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:07:23"
+},
+{
+"routes": 31,
+"dist": 36628,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 31,
+"dist": 36648,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 31,
+"dist": 36695,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 31,
+"dist": 36780,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n209": [
+{
+"routes": 6,
+"dist": 25116,
+"who": "inicial",
+"ts": "2026/12/18 19:39:00"
+},
+{
+"routes": 6,
+"dist": 25118,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 6,
+"dist": 25128,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n284": [
+{
+"routes": 11,
+"dist": 20613,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 15:04:25"
+},
+{
+"routes": 11,
+"dist": 20621,
+"who": "inicial",
+"ts": "2026/11/04 16:19:25"
+},
+{
+"routes": 11,
+"dist": 20626,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n561": [
+{
+"routes": 23,
+"dist": 32258,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/27 11:18:44"
+},
+{
+"routes": 23,
+"dist": 32270,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/25 22:30:18"
+},
+{
+"routes": 23,
+"dist": 32379,
+"who": "Wen Wang (HoHai University)",
+"ts": "2026/12/25 16:15:21"
+},
+{
+"routes": 23,
+"dist": 32419,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 20:00:07"
+},
+{
+"routes": 23,
+"dist": 32422,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 00:38:38"
+},
+{
+"routes": 23,
+"dist": 32424,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/16 23:42:33"
+},
+{
+"routes": 23,
+"dist": 32432,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/11 12:20:03"
+},
+{
+"routes": 23,
+"dist": 32460,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/11 12:19:10"
+},
+{
+"routes": 23,
+"dist": 32515,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/27 06:22:22"
+},
+{
+"routes": 23,
+"dist": 32567,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/26 20:01:05"
+},
+{
+"routes": 23,
+"dist": 32617,
+"who": "Zhang Yu (Beihang University)",
+"ts": "2026/11/26 09:44:37"
+},
+{
+"routes": 23,
+"dist": 32680,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/16 19:27:59"
+},
+{
+"routes": 23,
+"dist": 32704,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 23,
+"dist": 32707,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 23,
+"dist": 32717,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 23,
+"dist": 32724,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 23,
+"dist": 32729,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 23,
+"dist": 32784,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 23,
+"dist": 32790,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 23,
+"dist": 32816,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 23,
+"dist": 32854,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n106": [
+{
+"routes": 6,
+"dist": 14186,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n251": [
+{
+"routes": 22,
+"dist": 35691,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n153": [
+{
+"routes": 10,
+"dist": 14751,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n420": [
+{
+"routes": 41,
+"dist": 44439,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 41,
+"dist": 44463,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/19 02:42:43"
+},
+{
+"routes": 41,
+"dist": 44526,
+"who": "inicial",
+"ts": "2026/12/18 19:39:00"
+},
+{
+"routes": 41,
+"dist": 44584,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 41,
+"dist": 44586,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 41,
+"dist": 44610,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 41,
+"dist": 44620,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 41,
+"dist": 44641,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 41,
+"dist": 44645,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n573": [
+{
+"routes": 3,
+"dist": 22766,
+"who": "inicial",
+"ts": "2026/12/18 19:39:00"
+},
+{
+"routes": 3,
+"dist": 22776,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 22:21:08"
+},
+{
+"routes": 3,
+"dist": 22796,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 21:10:10"
+},
+{
+"routes": 3,
+"dist": 22799,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 19:13:52"
+},
+{
+"routes": 3,
+"dist": 22800,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 18:22:54"
+},
+{
+"routes": 3,
+"dist": 22803,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 17:51:28"
+},
+{
+"routes": 3,
+"dist": 22843,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 17:12:43"
+},
+{
+"routes": 3,
+"dist": 22854,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 00:35:30"
+},
+{
+"routes": 3,
+"dist": 22870,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/13 23:03:21"
+},
+{
+"routes": 3,
+"dist": 22896,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 3,
+"dist": 23006,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 3,
+"dist": 23443,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 20:10:40"
+},
+{
+"routes": 3,
+"dist": 23743,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 3,
+"dist": 23926,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 3,
+"dist": 23954,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n219": [
+{
+"routes": 17,
+"dist": 38201,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/13 11:54:22"
+},
+{
+"routes": 17,
+"dist": 38211,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 17,
+"dist": 38217,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n115": [
+{
+"routes": 8,
+"dist": 14623,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n336": [
+{
+"routes": 29,
+"dist": 72066,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/22 22:09:11"
+},
+{
+"routes": 29,
+"dist": 72114,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/22 04:47:55"
+},
+{
+"routes": 29,
+"dist": 72145,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/18 16:37:09"
+},
+{
+"routes": 29,
+"dist": 72166,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/18 01:29:14"
+},
+{
+"routes": 29,
+"dist": 72211,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 29,
+"dist": 72294,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 29,
+"dist": 72577,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 30,
+"dist": 71665,
+"who": "inicial",
+"ts": "2026/11/04 16:19:25"
+},
+{
+"routes": 30,
+"dist": 71673,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 30,
+"dist": 71687,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n139": [
+{
+"routes": 5,
+"dist": 14996,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n491": [
+{
+"routes": 22,
+"dist": 33055,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/23 21:10:20"
+},
+{
+"routes": 22,
+"dist": 33068,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/14 14:08:13"
+},
+{
+"routes": 22,
+"dist": 33073,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 17:16:15"
+},
+{
+"routes": 22,
+"dist": 33077,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 15:06:31"
+},
+{
+"routes": 22,
+"dist": 33079,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/10 11:17:11"
+},
+{
+"routes": 22,
+"dist": 33084,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 11:55:18"
+},
+{
+"routes": 22,
+"dist": 33094,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 22,
+"dist": 33125,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 22,
+"dist": 33133,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 22,
+"dist": 33134,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 22,
+"dist": 33135,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n685": [
+{
+"routes": 70,
+"dist": 76750,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 20:02:48"
+},
+{
+"routes": 70,
+"dist": 76767,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 16:29:23"
+},
+{
+"routes": 70,
+"dist": 76768,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 15:08:18"
+},
+{
+"routes": 70,
+"dist": 76803,
+"who": "Reinout Annaert (KU Leuven)",
+"ts": "2026/12/24 07:16:39"
+},
+{
+"routes": 70,
+"dist": 76902,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 70,
+"dist": 76949,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/13 14:48:13"
+},
+{
+"routes": 70,
+"dist": 76952,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/13 01:54:00"
+},
+{
+"routes": 70,
+"dist": 77023,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 00:53:32"
+},
+{
+"routes": 70,
+"dist": 77131,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 21:04:36"
+},
+{
+"routes": 70,
+"dist": 77206,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 17:18:20"
+},
+{
+"routes": 70,
+"dist": 77236,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 17:01:33"
+},
+{
+"routes": 70,
+"dist": 77403,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 70,
+"dist": 77410,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 70,
+"dist": 77435,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 70,
+"dist": 77535,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 70,
+"dist": 77536,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 71,
+"dist": 76503,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 71,
+"dist": 76633,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n480": [
+{
+"routes": 7,
+"dist": 27758,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/16 23:42:33"
+},
+{
+"routes": 7,
+"dist": 27774,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/16 03:12:09"
+},
+{
+"routes": 7,
+"dist": 27787,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/14 14:09:33"
+},
+{
+"routes": 7,
+"dist": 27802,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/11 02:43:06"
+},
+{
+"routes": 7,
+"dist": 27814,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 23:31:38"
+},
+{
+"routes": 7,
+"dist": 27845,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/27 06:22:22"
+},
+{
+"routes": 7,
+"dist": 27847,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/25 09:35:11"
+},
+{
+"routes": 7,
+"dist": 27848,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/24 17:08:11"
+},
+{
+"routes": 7,
+"dist": 27970,
+"who": "inicial",
+"ts": "2026/11/24 04:52:53"
+},
+{
+"routes": 7,
+"dist": 28005,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 7,
+"dist": 28017,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 7,
+"dist": 28018,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 7,
+"dist": 28124,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 7,
+"dist": 28180,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 7,
+"dist": 28181,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n204": [
+{
+"routes": 4,
+"dist": 15699,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n157": [
+{
+"routes": 19,
+"dist": 27220,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n162": [
+{
+"routes": 10,
+"dist": 21213,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n256": [
+{
+"routes": 19,
+"dist": 22078,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n895": [
+{
+"routes": 21,
+"dist": 51921,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 21,
+"dist": 52239,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/19 18:24:37"
+},
+{
+"routes": 21,
+"dist": 52242,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/19 13:08:00"
+},
+{
+"routes": 21,
+"dist": 52431,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/19 10:05:36"
+},
+{
+"routes": 21,
+"dist": 52512,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/17 02:21:19"
+},
+{
+"routes": 21,
+"dist": 52534,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/16 23:42:33"
+},
+{
+"routes": 21,
+"dist": 52646,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/16 17:09:43"
+},
+{
+"routes": 21,
+"dist": 52870,
+"who": "Julien Darlay (Hexaly)",
+"ts": "2026/12/16 07:33:32"
+},
+{
+"routes": 21,
+"dist": 52872,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/13 01:53:39"
+},
+{
+"routes": 21,
+"dist": 52884,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/12 20:23:50"
+},
+{
+"routes": 21,
+"dist": 53106,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/27 00:20:39"
+},
+{
+"routes": 21,
+"dist": 53126,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/24 08:00:57"
+},
+{
+"routes": 21,
+"dist": 53255,
+"who": "Mao Li (Individual)",
+"ts": "2026/11/23 17:23:22"
+},
+{
+"routes": 21,
+"dist": 53803,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/23 10:36:19"
+},
+{
+"routes": 21,
+"dist": 53898,
+"who": "Mao Li (Individual)",
+"ts": "2026/11/23 06:55:04"
+},
+{
+"routes": 21,
+"dist": 53933,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/22 22:09:11"
+},
+{
+"routes": 21,
+"dist": 54047,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/21 05:32:14"
+},
+{
+"routes": 21,
+"dist": 54053,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/20 11:34:55"
+},
+{
+"routes": 21,
+"dist": 54072,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/20 08:13:02"
+},
+{
+"routes": 21,
+"dist": 54331,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/20 04:47:25"
+},
+{
+"routes": 21,
+"dist": 56608,
+"who": "Aleksandr Chernikov (Alrevion)",
+"ts": "2026/11/19 16:03:25"
+},
+{
+"routes": 22,
+"dist": 50342,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 22,
+"dist": 50397,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 22,
+"dist": 50507,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:09:52"
+},
+{
+"routes": 22,
+"dist": 50581,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 22:45:47"
+},
+{
+"routes": 22,
+"dist": 50582,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 22,
+"dist": 50626,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 22,
+"dist": 50731,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n223": [
+{
+"routes": 7,
+"dist": 18004,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n214": [
+{
+"routes": 34,
+"dist": 29440,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n548": [
+{
+"routes": 68,
+"dist": 138797,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n120": [
+{
+"routes": 4,
+"dist": 18326,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n110": [
+{
+"routes": 27,
+"dist": 27573,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n599": [
+{
+"routes": 76,
+"dist": 102430,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 76,
+"dist": 102467,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/16 23:03:22"
+},
+{
+"routes": 76,
+"dist": 102590,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/16 19:37:16"
+},
+{
+"routes": 76,
+"dist": 102597,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/10 11:17:11"
+},
+{
+"routes": 76,
+"dist": 102649,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 17:31:19"
+},
+{
+"routes": 76,
+"dist": 102670,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 76,
+"dist": 102683,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/17 17:52:41"
+},
+{
+"routes": 76,
+"dist": 102692,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 08:47:26"
+},
+{
+"routes": 76,
+"dist": 102811,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/14 07:43:43"
+},
+{
+"routes": 76,
+"dist": 102922,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 02:08:26"
+},
+{
+"routes": 76,
+"dist": 102929,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 02:05:43"
+},
+{
+"routes": 76,
+"dist": 102985,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 01:54:33"
+},
+{
+"routes": 76,
+"dist": 102988,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/13 23:03:21"
+},
+{
+"routes": 76,
+"dist": 103087,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 76,
+"dist": 103203,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 76,
+"dist": 103235,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 06:30:42"
+},
+{
+"routes": 76,
+"dist": 103309,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 76,
+"dist": 103310,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:41"
+},
+{
+"routes": 76,
+"dist": 103524,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 76,
+"dist": 104404,
+"who": "inicial",
+"ts": "2026/11/05 11:01:05"
+},
+{
+"routes": 76,
+"dist": 104580,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 76,
+"dist": 105076,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 76,
+"dist": 105922,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n237": [
+{
+"routes": 13,
+"dist": 29447,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n228": [
+{
+"routes": 10,
+"dist": 19176,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/18 14:28:33"
+},
+{
+"routes": 10,
+"dist": 19186,
+"who": "inicial",
+"ts": "2026/11/09 22:01:30"
+},
+{
+"routes": 10,
+"dist": 19188,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 10,
+"dist": 19198,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n670": [
+{
+"routes": 11,
+"dist": 36242,
+"who": "inicial",
+"ts": "2026/12/26 23:14:56"
+},
+{
+"routes": 11,
+"dist": 36243,
+"who": "Wen Wang (HoHai University)",
+"ts": "2026/12/25 16:15:21"
+},
+{
+"routes": 11,
+"dist": 36254,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 20:02:40"
+},
+{
+"routes": 11,
+"dist": 36260,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 14:32:16"
+},
+{
+"routes": 11,
+"dist": 36265,
+"who": "Tuan Le (Optima Lab)",
+"ts": "2026/12/24 01:53:40"
+},
+{
+"routes": 11,
+"dist": 36356,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/23 03:00:51"
+},
+{
+"routes": 11,
+"dist": 36365,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/23 02:14:08"
+},
+{
+"routes": 11,
+"dist": 36483,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 11,
+"dist": 36553,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/12 20:24:16"
+},
+{
+"routes": 11,
+"dist": 36705,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 00:53:32"
+},
+{
+"routes": 11,
+"dist": 36737,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/09 22:21:08"
+},
+{
+"routes": 11,
+"dist": 36868,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 11,
+"dist": 36875,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 11,
+"dist": 36886,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:42"
+},
+{
+"routes": 11,
+"dist": 36918,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 11,
+"dist": 36925,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 11,
+"dist": 36942,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 11,
+"dist": 37038,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n401": [
+{
+"routes": 34,
+"dist": 82970,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/22 00:43:44"
+},
+{
+"routes": 34,
+"dist": 83118,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 35,
+"dist": 79083,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/14 22:44:20"
+},
+{
+"routes": 35,
+"dist": 79197,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 11:00:19"
+},
+{
+"routes": 35,
+"dist": 79257,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/17 20:29:36"
+},
+{
+"routes": 35,
+"dist": 79335,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/08 07:53:00"
+},
+{
+"routes": 35,
+"dist": 79345,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 35,
+"dist": 79439,
+"who": "inicial",
+"ts": "2026/11/03 20:26:30"
+},
+{
+"routes": 35,
+"dist": 79453,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n749": [
+{
+"routes": 26,
+"dist": 38564,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/25 22:40:24"
+},
+{
+"routes": 26,
+"dist": 38580,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/25 17:06:08"
+},
+{
+"routes": 26,
+"dist": 38593,
+"who": "Wen Wang (HoHai University)",
+"ts": "2026/12/25 16:15:21"
+},
+{
+"routes": 26,
+"dist": 38616,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 23:22:36"
+},
+{
+"routes": 26,
+"dist": 38667,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/24 20:00:07"
+},
+{
+"routes": 26,
+"dist": 38710,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 26,
+"dist": 38717,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 23:39:24"
+},
+{
+"routes": 26,
+"dist": 38757,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 12:32:00"
+},
+{
+"routes": 26,
+"dist": 38758,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 10:05:32"
+},
+{
+"routes": 26,
+"dist": 38764,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 26,
+"dist": 38775,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/10 22:19:32"
+},
+{
+"routes": 26,
+"dist": 38791,
+"who": "inicial",
+"ts": "2026/11/10 15:55:18"
+},
+{
+"routes": 26,
+"dist": 38796,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:42"
+},
+{
+"routes": 26,
+"dist": 38803,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:07:23"
+},
+{
+"routes": 26,
+"dist": 38996,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 26,
+"dist": 39085,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 26,
+"dist": 39150,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 26,
+"dist": 39298,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+],
+"XTW-n701": [
+{
+"routes": 25,
+"dist": 60077,
+"who": "Moret Alexis (Daliesk)",
+"ts": "2026/12/24 10:38:44"
+},
+{
+"routes": 25,
+"dist": 60090,
+"who": "Leon Lan (Applied Routing)",
+"ts": "2026/12/21 08:27:29"
+},
+{
+"routes": 25,
+"dist": 60151,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/10 01:34:38"
+},
+{
+"routes": 25,
+"dist": 60153,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/12/09 11:19:06"
+},
+{
+"routes": 25,
+"dist": 60190,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/12/08 00:37:06"
+},
+{
+"routes": 25,
+"dist": 60195,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/17 17:52:41"
+},
+{
+"routes": 25,
+"dist": 60210,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/14 07:43:43"
+},
+{
+"routes": 25,
+"dist": 60218,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/14 01:54:33"
+},
+{
+"routes": 25,
+"dist": 60219,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/13 23:03:21"
+},
+{
+"routes": 25,
+"dist": 60222,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 11:51:39"
+},
+{
+"routes": 25,
+"dist": 60471,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/12 06:41:50"
+},
+{
+"routes": 25,
+"dist": 60879,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 02:04:50"
+},
+{
+"routes": 25,
+"dist": 60945,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/12 00:03:25"
+},
+{
+"routes": 25,
+"dist": 60963,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 23:39:24"
+},
+{
+"routes": 26,
+"dist": 60001,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 18:24:22"
+},
+{
+"routes": 26,
+"dist": 60017,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/11 15:21:39"
+},
+{
+"routes": 26,
+"dist": 60036,
+"who": "Meena Ragheb (Akribia Team)",
+"ts": "2026/11/11 01:18:05"
+},
+{
+"routes": 26,
+"dist": 60053,
+"who": "inicial",
+"ts": "2026/11/10 15:55:18"
+},
+{
+"routes": 26,
+"dist": 60072,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/09 16:11:42"
+},
+{
+"routes": 26,
+"dist": 60137,
+"who": "Francesco Saccomanno (UNICAL)",
+"ts": "2026/11/07 23:27:08"
+},
+{
+"routes": 26,
+"dist": 60323,
+"who": "inicial",
+"ts": "2026/11/05 11:01:05"
+},
+{
+"routes": 26,
+"dist": 60370,
+"who": "inicial",
+"ts": "2026/11/04 16:19:26"
+},
+{
+"routes": 26,
+"dist": 60459,
+"who": "inicial",
+"ts": "2026/11/03 21:23:38"
+},
+{
+"routes": 26,
+"dist": 60637,
+"who": "inicial",
+"ts": "2026/11/02 17:40:48"
+}
+]
+}

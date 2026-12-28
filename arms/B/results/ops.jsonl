@@ -1,0 +1,26 @@
+{"ts": 1798424448, "op": "campaign", "wall_s": 272.5, "core_s": 1920.0, "uso_dos_nucleos": 0.881, "erro": null}
+{"ts": 1798424876, "op": "evaluate", "wall_s": 43.6, "core_s": 320.0, "uso_dos_nucleos": 0.917, "erro": null}
+{"ts": 1798424987, "op": "evaluate", "wall_s": 47.2, "core_s": 320.0, "uso_dos_nucleos": 0.847, "erro": null}
+{"ts": 1798425051, "op": "evaluate", "wall_s": 43.6, "core_s": 320.0, "uso_dos_nucleos": 0.917, "erro": null}
+{"ts": 1798425168, "op": "evaluate", "wall_s": 47.2, "core_s": 320.0, "uso_dos_nucleos": 0.847, "erro": null}
+{"ts": 1798425288, "op": "evaluate", "wall_s": 43.8, "core_s": 320.0, "uso_dos_nucleos": 0.914, "erro": null}
+{"ts": 1798425405, "op": "evaluate", "wall_s": 43.6, "core_s": 320.0, "uso_dos_nucleos": 0.917, "erro": null}
+{"ts": 1798425451, "op": "evaluate", "wall_s": 43.6, "core_s": 320.0, "uso_dos_nucleos": 0.917, "erro": null}
+{"ts": 1798425518, "op": "evaluate", "wall_s": 33.6, "core_s": 240.0, "uso_dos_nucleos": 0.892, "erro": null}
+{"ts": 1798425558, "op": "test_solver", "wall_s": 15.5, "core_s": 30.0, "uso_dos_nucleos": 0.241, "erro": null}
+{"ts": 1798425577, "op": "evaluate", "wall_s": 5.0, "core_s": 5.0, "uso_dos_nucleos": 0.125, "erro": null}
+{"ts": 1798425585, "op": "evaluate", "wall_s": 10.0, "core_s": 30.0, "uso_dos_nucleos": 0.374, "erro": null}
+{"ts": 1798425599, "op": "test_solver", "wall_s": 13.6, "core_s": 30.0, "uso_dos_nucleos": 0.276, "erro": null}
+{"ts": 1798425622, "op": "campaign", "wall_s": 0.0, "core_s": 0.0, "uso_dos_nucleos": 0.0, "erro": "ValueError: XTW-n327 está no holdout lacrado: só a avaliação final pode usá-la"}
+{"ts": 1798425625, "op": "campaign", "wall_s": 0.0, "core_s": 0.0, "uso_dos_nucleos": 0.0, "erro": "ValueError: XTW-n308 está no holdout lacrado: só a avaliação final pode usá-la"}
+{"ts": 1798425628, "op": "campaign", "wall_s": 0.0, "core_s": 0.0, "uso_dos_nucleos": 0.0, "erro": "ValueError: XTW-n327 está no holdout lacrado: só a avaliação final pode usá-la"}
+{"ts": 1798425632, "op": "campaign", "wall_s": 0.0, "core_s": 0.0, "uso_dos_nucleos": 0.0, "erro": "ValueError: XTW-n351 está no holdout lacrado: só a avaliação final pode usá-la"}
+{"ts": 1798425632, "op": "campaign", "wall_s": 0.0, "core_s": 0.0, "uso_dos_nucleos": 0.0, "erro": "ValueError: XTW-n327 está no holdout lacrado: só a avaliação final pode usá-la"}
+{"ts": 1798425632, "op": "campaign", "wall_s": 0.0, "core_s": 0.0, "uso_dos_nucleos": 0.0, "erro": "ValueError: XTW-n294 está no holdout lacrado: só a avaliação final pode usá-la"}
+{"ts": 1798425632, "op": "campaign", "wall_s": 0.0, "core_s": 0.0, "uso_dos_nucleos": 0.0, "erro": "ValueError: XTW-n308 está no holdout lacrado: só a avaliação final pode usá-la"}
+{"ts": 1798425632, "op": "campaign", "wall_s": 0.0, "core_s": 0.0, "uso_dos_nucleos": 0.0, "erro": "ValueError: XTW-n275 está no holdout lacrado: só a avaliação final pode usá-la"}
+{"ts": 1798425632, "op": "campaign", "wall_s": 53.1, "core_s": 360.0, "uso_dos_nucleos": 0.848, "erro": "ValueError: XTW-n359 está no holdout lacrado: só a avaliação final pode usá-la"}
+{"ts": 1798425685, "op": "campaign", "wall_s": 49.5, "core_s": 360.0, "uso_dos_nucleos": 0.909, "erro": "ValueError: XTW-n280 está no holdout lacrado: só a avaliação final pode usá-la"}
+{"ts": 1798425735, "op": "campaign", "wall_s": 0.0, "core_s": 0.0, "uso_dos_nucleos": 0.0, "erro": "ValueError: orçamento de CPU esgotado: {'gasto_nucleo_h': 1.45, 'total_nucleo_h': 1.5, 'nucleos': 8}"}
+{"ts": 1798425966, "op": "compare", "wall_s": 0.0, "core_s": 0.0, "uso_dos_nucleos": 0.0, "erro": "AttributeError: 'str' object has no attribute 'get'"}
+{"ts": 1798425972, "op": "compare", "wall_s": 33.6, "core_s": 120.0, "uso_dos_nucleos": 0.446, "erro": null}

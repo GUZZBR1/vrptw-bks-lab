@@ -1,0 +1,221 @@
+{
+"pyvrp": "0.14.1",
+"rows": [
+{
+"instance": "XTW-n247",
+"seed": 1,
+"time": 60.0,
+"feasible": true,
+"routes": 13,
+"distance": 16381,
+"reason": "ok"
+},
+{
+"instance": "XTW-n247",
+"seed": 2,
+"time": 60.0,
+"feasible": true,
+"routes": 13,
+"distance": 16315,
+"reason": "ok"
+},
+{
+"instance": "XTW-n247",
+"seed": 3,
+"time": 60.0,
+"feasible": true,
+"routes": 13,
+"distance": 16378,
+"reason": "ok"
+},
+{
+"instance": "XTW-n344",
+"seed": 1,
+"time": 60.0,
+"feasible": true,
+"routes": 16,
+"distance": 24396,
+"reason": "ok"
+},
+{
+"instance": "XTW-n344",
+"seed": 2,
+"time": 60.0,
+"feasible": true,
+"routes": 16,
+"distance": 24414,
+"reason": "ok"
+},
+{
+"instance": "XTW-n344",
+"seed": 3,
+"time": 60.0,
+"feasible": true,
+"routes": 16,
+"distance": 24376,
+"reason": "ok"
+},
+{
+"instance": "XTW-n439",
+"seed": 1,
+"time": 60.0,
+"feasible": true,
+"routes": 18,
+"distance": 33940,
+"reason": "ok"
+},
+{
+"instance": "XTW-n439",
+"seed": 2,
+"time": 60.0,
+"feasible": true,
+"routes": 18,
+"distance": 33417,
+"reason": "ok"
+},
+{
+"instance": "XTW-n439",
+"seed": 3,
+"time": 60.0,
+"feasible": true,
+"routes": 18,
+"distance": 35613,
+"reason": "ok"
+},
+{
+"instance": "XTW-n561",
+"seed": 1,
+"time": 60.0,
+"feasible": true,
+"routes": 23,
+"distance": 38113,
+"reason": "ok"
+},
+{
+"instance": "XTW-n561",
+"seed": 2,
+"time": 60.0,
+"feasible": true,
+"routes": 23,
+"distance": 38546,
+"reason": "ok"
+},
+{
+"instance": "XTW-n561",
+"seed": 3,
+"time": 60.0,
+"feasible": true,
+"routes": 23,
+"distance": 38745,
+"reason": "ok"
+},
+{
+"instance": "XTW-n670",
+"seed": 1,
+"time": 60.0,
+"feasible": true,
+"routes": 11,
+"distance": 39104,
+"reason": "ok"
+},
+{
+"instance": "XTW-n670",
+"seed": 2,
+"time": 60.0,
+"feasible": true,
+"routes": 11,
+"distance": 39056,
+"reason": "ok"
+},
+{
+"instance": "XTW-n670",
+"seed": 3,
+"time": 60.0,
+"feasible": true,
+"routes": 11,
+"distance": 39557,
+"reason": "ok"
+},
+{
+"instance": "XTW-n783",
+"seed": 1,
+"time": 60.0,
+"feasible": true,
+"routes": 7,
+"distance": 42146,
+"reason": "ok"
+},
+{
+"instance": "XTW-n783",
+"seed": 2,
+"time": 60.0,
+"feasible": true,
+"routes": 6,
+"distance": 43447,
+"reason": "ok"
+},
+{
+"instance": "XTW-n783",
+"seed": 3,
+"time": 60.0,
+"feasible": true,
+"routes": 6,
+"distance": 42690,
+"reason": "ok"
+},
+{
+"instance": "XTW-n895",
+"seed": 1,
+"time": 60.0,
+"feasible": true,
+"routes": 24,
+"distance": 50631,
+"reason": "ok"
+},
+{
+"instance": "XTW-n895",
+"seed": 2,
+"time": 60.0,
+"feasible": true,
+"routes": 24,
+"distance": 51266,
+"reason": "ok"
+},
+{
+"instance": "XTW-n895",
+"seed": 3,
+"time": 60.0,
+"feasible": true,
+"routes": 24,
+"distance": 51345,
+"reason": "ok"
+},
+{
+"instance": "XTW-n957",
+"seed": 1,
+"time": 60.0,
+"feasible": true,
+"routes": 78,
+"distance": 91453,
+"reason": "ok"
+},
+{
+"instance": "XTW-n957",
+"seed": 2,
+"time": 60.0,
+"feasible": true,
+"routes": 77,
+"distance": 91384,
+"reason": "ok"
+},
+{
+"instance": "XTW-n957",
+"seed": 3,
+"time": 60.0,
+"feasible": true,
+"routes": 78,
+"distance": 91723,
+"reason": "ok"
+}
+]
+}

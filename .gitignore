@@ -1,0 +1,21 @@
+.venv/
+bin/
+run/
+results/bin/
+workspace/pools/
+__pycache__/
+
+# dados de terceiros (CVRPLib) e saídas regeneráveis
+data/
+**/pools/
+**/recombined/
+# estado de execução: alvos secretos, sockets, pids, cópias dos dados
+lab2/state/
+ctl/
+ipc/
+arms/*/ctl/
+arms/*/ipc/
+*.sock
+*.gcda
+*.log
+.env

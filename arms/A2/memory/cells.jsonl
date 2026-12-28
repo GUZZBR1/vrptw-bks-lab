@@ -1,0 +1,7 @@
+{"ts": 1798423690, "seconds": 0.0, "code": "import json; print(json.dumps(budget()))", "out": "{\"gasto_nucleo_h\": 0.0, \"total_nucleo_h\": 1.5, \"nucleos\": 8}\n"}
+{"ts": 1798424297, "seconds": 607.0, "code": "print(campaign(wall_seconds=600, time_limit=60))", "out": "{'execucoes': 72, 'melhoraram_a_publica': {}, 'orcamento': {'gasto_nucleo_h': 1.2, 'total_nucleo_h': 1.5, 'nucleos': 8}}\n"}
+{"ts": 1798424297, "seconds": 0.0, "code": "import json; print(json.dumps(budget()))", "out": "{\"gasto_nucleo_h\": 1.2, \"total_nucleo_h\": 1.5, \"nucleos\": 8}\n"}
+{"ts": 1798424367, "seconds": 70.0, "code": "print(campaign(wall_seconds=125.00000000000003, time_limit=60))", "out": "{'execucoes': 8, 'melhoraram_a_publica': {}, 'orcamento': {'gasto_nucleo_h': 1.33, 'total_nucleo_h': 1.5, 'nucleos': 8}}\n"}
+{"ts": 1798424367, "seconds": 0.0, "code": "import json; print(json.dumps(budget()))", "out": "{\"gasto_nucleo_h\": 1.33, \"total_nucleo_h\": 1.5, \"nucleos\": 8}\n"}
+{"ts": 1798424434, "seconds": 67.2, "code": "print(campaign(wall_seconds=66.49999999999997, time_limit=60))", "out": "{'execucoes': 8, 'melhoraram_a_publica': {}, 'orcamento': {'gasto_nucleo_h': 1.47, 'total_nucleo_h': 1.5, 'nucleos': 8}}\n"}
+{"ts": 1798424434, "seconds": 0.0, "code": "import json; print(json.dumps(budget()))", "out": "{\"gasto_nucleo_h\": 1.47, \"total_nucleo_h\": 1.5, \"nucleos\": 8}\n"}
