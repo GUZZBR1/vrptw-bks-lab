@@ -54,7 +54,15 @@ colab = JOB["colab"]
 if colab:
     for d in ("/tmp/cases", "/tmp/work"):
         shutil.rmtree(d, ignore_errors=True)
-zipfile.ZipFile(io.BytesIO(base64.b64decode(JOB["zip"]))).extractall("/tmp")
+def safe_extract(z, dest):
+    # recusa membros com caminho absoluto ou que saiam de dest (Zip Slip)
+    root = os.path.realpath(dest)
+    for m in z.namelist():
+        target = os.path.realpath(os.path.join(root, m))
+        if os.path.isabs(m) or not target.startswith(root + os.sep):
+            raise SystemExit(f"caminho inválido no lote: {m!r}")
+    z.extractall(dest)
+safe_extract(zipfile.ZipFile(io.BytesIO(base64.b64decode(JOB["zip"]))), "/tmp")
 os.makedirs("/tmp/work/out", exist_ok=True)
 extra = {}
 if colab:

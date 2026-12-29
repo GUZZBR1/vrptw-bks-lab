@@ -1,0 +1,84 @@
+{
+  "D1_distance_truncation": {
+    "instance_depot_to_customer_distance": 100000,
+    "uint16_value": 34464,
+    "solver_printed_cost": 68929,
+    "verifier_exact_cost": 200001,
+    "confirmed": true
+  },
+  "D2_duplicate_node_accepted": {
+    "coords_used_for_node_2": [
+      5,
+      5
+    ],
+    "error_raised": false,
+    "confirmed": true
+  },
+  "D3_malformed_route_dropped": {
+    "parsed": [
+      [
+        1
+      ]
+    ],
+    "verdict_on_2_customers": "1 clientes não visitados exatamente uma vez",
+    "confirmed": true,
+    "direction": "safe (rejected)"
+  },
+  "V_missing_customer_rejected": true,
+  "V_hand_case_wait_and_return": true,
+  "V_hand_case_late_arrival_rejected": true,
+  "V_hand_case_horizon_rejected": true,
+  "R1_same_seed_same_output": {
+    "case": "XTW-n190-s0-0.vrp",
+    "identical": false,
+    "confirmed": true
+  },
+  "L1_shared_list_double_assignments": {
+    "events": 0,
+    "confirmed": false
+  },
+  "I1_socket_mode_default_umask": {
+    "mode": "0o755",
+    "connect_by_owner_ok": true,
+    "note": "isolamento real depende do bwrap (não testável sem bwrap)"
+  },
+  "A1_ledgers": {
+    "results/ledger.jsonl": {
+      "chain_intact": true,
+      "entries": 413,
+      "runs_verified_by_current_verifier": 412,
+      "runs": 412
+    },
+    "results/snapshots/ledger.harness-v1.jsonl": {
+      "chain_intact": true,
+      "entries": 365,
+      "runs_verified_by_current_verifier": 364,
+      "runs": 364
+    },
+    "arms/A/results/ledger.jsonl": {
+      "chain_intact": true,
+      "entries": 88,
+      "runs_verified_by_current_verifier": 88,
+      "runs": 88
+    },
+    "arms/A2/results/ledger.jsonl": {
+      "chain_intact": true,
+      "entries": 88,
+      "runs_verified_by_current_verifier": 88,
+      "runs": 88
+    },
+    "arms/B/results/ledger.jsonl": {
+      "chain_intact": true,
+      "entries": 126,
+      "runs_verified_by_current_verifier": 126,
+      "runs": 126
+    },
+    "arms/C/results/ledger.jsonl": {
+      "chain_intact": true,
+      "entries": 198,
+      "runs_verified_by_current_verifier": 198,
+      "runs": 198
+    }
+  },
+  "A2_tracked_cases_with_duplicate_nodes": []
+}

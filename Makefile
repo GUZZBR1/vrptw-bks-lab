@@ -13,4 +13,4 @@ smoke:
 
 doctor:
 	@for tool in $(PYTHON) $(CXX) bwrap prlimit taskset; do command -v $$tool || echo "Missing: $$tool"; done
-	@for path in research/cases research/recovery.json research/classic_sweep.json data/xtw data/xtw_bks data/xltw_test data/xtw_bks_table.json; do test -e $$path || echo "Missing: $$path"; done
+	@for path in .venv/bin/python research/cases research/recovery.json research/classic_sweep.json data/xtw data/xtw_bks data/xltw_test data/xtw_bks_table.json; do test -e $$path || echo "Missing: $$path"; done

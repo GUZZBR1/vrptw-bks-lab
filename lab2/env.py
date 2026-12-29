@@ -19,6 +19,7 @@ import signal
 import subprocess
 import sys
 import tempfile
+import queue
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -163,12 +164,16 @@ def evaluate(text, part, limit, seeds, *, replay=None, binary=None):
         raise ValueError('lote vazio ou repetido')
     binary = binary or build(text)
     folder = CASES / "dev" if part == "dev" else SECRET / "confirm"
-    free = list(_physical)  # o kernel do agente está congelado: o juiz usa todos os núcleos físicos
+    # fila thread-safe: cada worker retira um núcleo exclusivo e o devolve ao terminar
+    # (o kernel do agente está congelado: o juiz usa todos os núcleos físicos)
+    free = queue.Queue()
+    for c in _physical:
+        free.put(c)
 
     def one(job):
         name, seed = job
         permutation = secrets.randbits(128) if replay is None else replay[job]
-        core = free.pop()
+        core = free.get()
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 tmp = Path(tmp)
@@ -187,7 +192,7 @@ def evaluate(text, part, limit, seeds, *, replay=None, binary=None):
                     ok, why = False, "estourou o tempo"
                 return dict(case=name, seed=seed, permutation=permutation, ok=ok, k=k, d=d, why=why if ok or code == 0 else err[-200:], wall=wall)
         finally:
-            free.append(core)
+            free.put(core)
 
     with ThreadPoolExecutor(len(_physical)) as ex:
         results = list(ex.map(one, jobs))
