@@ -9,7 +9,9 @@ Você tem `python` (kernel persistente, sem rede, 1 núcleo físico dedicado) e 
 sandbox com 7 núcleos físicos exclusivos (sem contenção com o REPL):
 - `run(inst, time=30, seed=1, args=(), init=None, source=None)`
 - `evaluate(jobs, source=None)` / `evaluate_async(jobs, source=None)` + `result(ticket, wait=False)`:
-  execute lotes em paralelo enquanto continua analisando no REPL.
+  execute lotes locais em paralelo nos 7 núcleos físicos enquanto continua analisando no REPL.
+- `remote_submit(source, jobs, shards=8, timeout=600)` + `remote_collect(ticket, wait=600)`:
+  dispara lotes extras em paralelo no **Kaggle (5 máquinas) + Colab (3 máquinas)** ao mesmo tempo que os 7 núcleos locais continuam livres; todos os resultados são re-verificados localmente. Use `pair_id` igual em jobs A/B para rodarem na mesma máquina remota.
 - `compare(A, B, instances=..., time_limit=..., repeats=...)`: comparação lexicográfica pareada.
 - `test_solver(source, time_limit=..., repeats=...)`: valida contrato e compara contra o campeão.
 - `trace(run_id, tail=200)`: lê o `stderr` completo (trajetória, checkpoints, ops/s) gravado pelo juiz.

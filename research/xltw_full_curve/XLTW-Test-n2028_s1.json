@@ -1,0 +1,12 @@
+{
+  "instance": "XLTW-Test-n2028.vrp",
+  "n": 2027,
+  "lb_k": 1,
+  "limit": 3649,
+  "seed": 1,
+  "ok": true,
+  "k": 99,
+  "d": 108317,
+  "why": "ok",
+  "trace": "XLTW-Test-n2028_s1.trace.log"
+}

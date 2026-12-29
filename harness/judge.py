@@ -443,8 +443,43 @@ def campaign(wall_seconds=300, time_limit=60.0, instances=None, warm_public=True
     return {"execucoes": done, "melhoraram_a_publica": best, "orcamento": budget()}
 
 
+def remote_submit(source, jobs, shards=8, timeout=600):
+    """Submete lote remoto (Kaggle + Colab) fora do sandbox, validando fonte e instâncias (nunca sealed/)."""
+    text = agent_bytes(source or champion())
+    ext = ".py" if str(source or champion()).endswith(".py") else ".cpp"
+    for j in jobs:
+        instance_path(j["instance"])
+        positive_time(j["time"])
+    with tempfile.TemporaryDirectory() as tmp:
+        sp = Path(tmp) / f"solver{ext}"
+        sp.write_bytes(text)
+        jp = Path(tmp) / "jobs.json"
+        jp.write_text(json.dumps(jobs))
+        p = subprocess.run([sys.executable, str(ROOT / "research" / "remote_batch.py"), "submit",
+                            "--solver", str(sp), "--jobs", str(jp),
+                            "--shards", str(min(8, max(1, int(shards)))),
+                            "--timeout", str(min(1800, max(60, int(timeout))))],
+                           capture_output=True, text=True, timeout=180)
+        if p.returncode:
+            raise ValueError((p.stderr or p.stdout)[-1500:])
+        return p.stdout.strip()
+
+
+def remote_collect(ticket, wait=600):
+    """Coleta e re-verifica localmente um lote remoto (Kaggle + Colab)."""
+    t = str(ticket).strip().split(":")[0]
+    p = subprocess.run([sys.executable, str(ROOT / "research" / "remote_batch.py"), "collect", t,
+                        "--wait", str(min(1800, max(0, int(wait))))],
+                       capture_output=True, text=True, timeout=int(wait) + 120)
+    summary = ROOT / "research" / "remote_runs" / t / "summary.json"
+    if summary.exists():
+        return json.loads(summary.read_text())
+    return (p.stdout + "\n" + p.stderr).strip()[-2000:]
+
+
 OPS = {"budget": budget, "champion": champion, "test_solver": test_solver, "campaign": campaign,
        "evaluate": evaluate, "compare": compare, "submit": submit,
+       "remote_submit": remote_submit, "remote_collect": remote_collect,
        "audit_chain": lambda: ledger.check(), "ping": lambda: "ok", "submit_batch": submit_batch, "result": result}
 
 
