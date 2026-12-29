@@ -329,6 +329,18 @@ struct ElitePool {
   }
 };
 
+// Diagnóstico da fase de frota (research/fleet_diag). Sem -DFLEET_DIAG estas macros somem.
+#ifdef FLEET_DIAG
+#include "../../research/fleet_diag/telemetry.hpp"
+#define DIAG(...) __VA_ARGS__
+#define TEL(id, call) tel.op(id, [&] { return call; })
+#define TELX(id, call) tel.opOutput(id, outBuf, [&] { return call; })
+#else
+#define DIAG(...)
+#define TEL(id, call) call
+#define TELX(id, call) call
+#endif
+
 struct Solver {
   int n = 0, Q = 0, H = 0, K = 0, Kd = 0;
   int e0 = 0;
@@ -7134,6 +7146,30 @@ struct Solver {
     return false;
   }
 
+#ifdef FLEET_DIAG
+  FleetTel tel;
+  // Ruin-and-recreate a temperatura constante, sem mexer nos clientes sem lugar nem em saveBest().
+  void diagPerturb(double T, long long its) {
+    vector<int> hold;
+    hold.swap(absent);
+    fleetMode = capTight = capUltraTight = false;
+    packW = 1;
+    absW = nullptr;
+    maxRoutes = used;
+    for (long long i = 0; i < its; i++) {
+      if ((i & 127) == 0) elapsed();
+      begin();
+      ruin(P.cbar, P.lmax, rng.real() < 0.30);
+      const double thr = -T * std::log(rng.real() + 1e-300);
+      recreate(false, 1, oTotal + (long long)(thr + 1.5 * T) + 1);
+      if (absent.empty() && total < oTotal + thr + 1.5 * T) leanLocalSearch(order, P.lsk);
+      if (absent.empty() && (used < oUsed || total < oTotal + thr)) commit();
+      else rollback(), absent.clear();
+    }
+    absent.swap(hold);
+  }
+#endif
+
   // Fleet Reduction Engine (Phase 1 & Opportunistic Phase-2 Probes)
   bool runFleetReduction(double deadline, double stallPolishSec, double stallGiveUpSec,
                          int lb, bool allowMidPolish, long long& itTotal,
@@ -7151,6 +7187,8 @@ struct Solver {
     int startUsed = bUsed;
     int polishesAtCurrentK = 0;
     int lastDroppedR = -1;
+    DIAG(tel.init(*this);)
+    DIAG(if (getenv("DIAG_DIR")) patienceSec = 1e18;)  // espera o travamento em vez de desistir antes
 
     // Smart dropRoute() with zero-sqrt absorbability/overlap/slack scoring +
     // route-failure diversification + immediate deterministic greedy drain
@@ -7255,11 +7293,13 @@ struct Solver {
 
       if (pick < 0) return;
       lastDroppedR = pick;
+      DIAG(vector<int> dropped;)
       begin();
       while (Rcnt[pick]) {
         int c = (int)D[S(pick)].nx;
         remove(c);
         absent.push_back(c);
+        DIAG(dropped.push_back(c);)
       }
       commit();
       maxRoutes = used;
@@ -7285,6 +7325,7 @@ struct Solver {
         }
         commit();
       }
+      DIAG(tel.attempt(*this, pick, dropped, diversify);)
     };
 
     restoreBest();
@@ -7312,6 +7353,7 @@ struct Solver {
     while (!g_stop) {
       if (absent.empty()) {
         saveBest();
+        DIAG(tel.cut(*this);)
         lastDrop = elapsed();
         lastRouteCut = lastDrop;
         lastProgress = lastDrop;
@@ -7336,6 +7378,40 @@ struct Solver {
       if ((it & 63) == 0) {
         double t = elapsed();
         if (t >= deadline) break;
+#ifdef FLEET_DIAG
+        if (tel.fork4(*this)) {  // só no processo-ramo; o pai espera e termina
+          const bool swapTarget = tel.branch & 1, perturb = tel.branch & 2;  // A 00, B 10, C 01, D 11
+          rng = Rng(0xD1A6000ULL + tel.seedIdx);
+          allowMidPolish = false;  // a troca automática de rota mudaria o tratamento
+          patienceSec = 1e18;
+          deadline = t + (getenv("DIAG_BUDGET") ? atof(getenv("DIAG_BUDGET")) : 30.0);
+          if (swapTarget) {
+            if (lastDroppedR >= 0 && lastDroppedR < n) routeFailCnt[lastDroppedR] += 1000;
+            restoreBest();
+            absent.clear();
+          }
+          if (perturb) {
+            const double avgE = (double)bTotal / std::max(1, n + bUsed);
+            setPhase(db, dc, dl);
+            diagPerturb(0.25 * std::clamp(1.75 * avgE, 55.0, 95.0), 400LL * n);
+            setPhase(P.fblink, P.fcbar, P.flmax);
+            fleetMode = true;
+            absW = &absCnt;
+            updateCapFlags();
+          }
+          if (swapTarget && used < bUsed) continue;  // a perturbação já cortou
+          if (swapTarget) {
+            syncBestFull();
+            for (int i = 1; i <= n; i++) absCnt[i] = std::max(1u, absCnt[i] >> 1);
+            dropRoute(true);
+            itSinceDrop = 0;
+          }
+          bestAbs = (int)absent.size();
+          lastDrop = lastProgress = elapsed();
+          tel.start(*this);
+          continue;
+        }
+#endif
         double stalled = t - lastProgress;
         double sinceDrop = t - lastDrop;
 
@@ -7487,10 +7563,10 @@ struct Solver {
         absent.erase(absent.begin() + idx);
         if (findInsertionNoBlink(focusC, false, -1, -1, true)) {
           insertAfterKnown(focusC, bestAfter, bestAc, bestCb);
-        } else if (!tryFeasibleEjectionChain(focusC, 3, &absCnt) &&
-                   !(capTight && tryCapFreeSwap(focusC))) {
+        } else if (!TEL(TO_CHAIN, tryFeasibleEjectionChain(focusC, 3, &absCnt)) &&
+                   !(capTight && TEL(TO_CAPSWAP, tryCapFreeSwap(focusC)))) {
           outBuf.clear();
-          if (tryEjectDeep(focusC, absCnt, outBuf, true)) {
+          if (TELX(TO_DEEP, tryEjectDeep(focusC, absCnt, outBuf, true))) {
             absent.insert(absent.end(), outBuf.begin(), outBuf.end());
             perturbAround(focusC, 5);
           } else {
@@ -7507,21 +7583,21 @@ struct Solver {
         if (absent.size() <= 8 && (it & 3) == 0) {
           still.clear();
           for (int c : absent) {
-            if (!trySqueeze1(c)) still.push_back(c);
+            if (!TEL(TO_SQ1, trySqueeze1(c))) still.push_back(c);
           }
           absent.swap(still);
         }
         if (!absent.empty() && absent.size() <= 6 && (it & 7) == 0) {
           still.clear();
           for (int c : absent) {
-            if (!trySqueeze2(c)) still.push_back(c);
+            if (!TEL(TO_SQ2, trySqueeze2(c))) still.push_back(c);
           }
           absent.swap(still);
         }
         if (capTight && !absent.empty() && absent.size() <= 14 && (it & 7) == 0) {
           still.clear();
           for (int c : absent) {
-            if (!tryCapFreeSwap(c)) still.push_back(c);
+            if (!TEL(TO_CAPSWAP, tryCapFreeSwap(c))) still.push_back(c);
           }
           absent.swap(still);
         }
@@ -7529,7 +7605,7 @@ struct Solver {
           still.clear();
           outBuf.clear();
           for (int c : absent) {
-            if (!tryEject(c, absCnt, outBuf)) still.push_back(c);
+            if (!TELX(TO_EJECT, tryEject(c, absCnt, outBuf))) still.push_back(c);
           }
           still.insert(still.end(), outBuf.begin(), outBuf.end());
           absent.swap(still);
@@ -7563,6 +7639,7 @@ struct Solver {
           for (int i = 1; i <= n; i++) absCnt[i] = std::max(1u, absCnt[i] >> 1);
       }
 
+      DIAG(tel.step(*this, accept ? absent : oldAbsBuf, accept, !capTight && itSinceDrop > P1_EASY * n);)
       if (accept) {
         commit();
       } else {
@@ -7575,12 +7652,14 @@ struct Solver {
         }
       }
 
+      DIAG(tel.window(*this);)
       if ((int)absent.size() < bestAbs) {
         bestAbs = (int)absent.size();
         if (bestAbs <= 18) lastProgress = elapsed();
       }
     }
 
+    DIAG(if (tel.child) tel.finish(*this, false); tel.close(*this, "fim"); if (tel.f) fclose(tel.f), tel.f = nullptr;)
     setPhase(db, dc, dl);
     fleetMode = false;
     capTight = false;

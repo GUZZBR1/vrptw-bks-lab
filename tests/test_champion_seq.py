@@ -1,4 +1,4 @@
-"""Regras da CVRPLib que o solver sequencial precisa cumprir (offline, ~25 s)."""
+"""Regras da CVRPLib que o solver sequencial precisa cumprir (offline, ~55 s)."""
 import os
 import shutil
 import signal
@@ -12,7 +12,7 @@ from pathlib import Path
 from harness import verify
 
 ROOT = Path(__file__).resolve().parent.parent
-INSTANCE = ROOT / "research/cases/XTW-n837-s0-0.vrp"
+INSTANCE = ROOT / "research/cases/XTW-n957-s0-0.vrp"  # a fase de frota itera e trava aqui
 
 
 def blocks(text):
@@ -87,6 +87,18 @@ class ChampionSeq(unittest.TestCase):
         p.send_signal(signal.SIGTERM)
         out = p.communicate(timeout=5)[0]
         self.assertValid(blocks(out)[0][-1])
+
+    def test_telemetry_does_not_change_search(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            exe, tel = Path(tmp) / "diag", Path(tmp) / "tel.jsonl"
+            subprocess.run(["g++", "-O3", "-march=x86-64-v3", "-std=c++17", "-DFLEET_DIAG",
+                            str(ROOT / "workspace/exp/champion_seq.cpp"), "-o", str(exe)], check=True, timeout=300)
+            plain = subprocess.run(self.cmd(8, 5), capture_output=True, text=True, check=True, timeout=30).stdout
+            diag = subprocess.run([str(exe), *self.cmd(8, 5)[1:]], capture_output=True, text=True, check=True,
+                                  timeout=30, env={**os.environ, "TEL_OUT": str(tel)}).stdout
+            self.assertGreaterEqual(len(blocks(plain)[0]), 2)
+            self.assertEqual(blocks(plain)[0][:2], blocks(diag)[0][:2])
+            self.assertIn('"tipo":"janela"', tel.read_text())
 
     def test_requires_exactly_three_arguments(self):
         self.assertEqual(subprocess.run([str(self.binary), str(INSTANCE), "1"],
