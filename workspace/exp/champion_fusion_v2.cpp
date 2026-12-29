@@ -6297,7 +6297,8 @@ struct Solver {
 
   // Fleet Reduction Engine (Phase 1 & Opportunistic Phase-2 Probes)
   bool runFleetReduction(double deadline, double stallPolishSec, double stallGiveUpSec,
-                         int lb, bool allowMidPolish, long long& itTotal) {
+                         int lb, bool allowMidPolish, long long& itTotal,
+                         double patienceSec = 0.0) {
     if (bUsed <= lb || elapsed() >= deadline) return false;
     vector<uint32_t> absCnt(n + 1, 1);
     vector<int> routeFailCnt(n, 0);
@@ -6453,6 +6454,7 @@ struct Solver {
     int bestAbs = (int)absent.size();
     double lastDrop = elapsed();
     double lastProgress = lastDrop;
+    double lastRouteCut = lastDrop;
     double lastSqueezeT = lastDrop - 1.0;
     double lastCascadeT = lastDrop - 1.0;
     double lastTargetCompT = lastDrop - 1.0;
@@ -6469,6 +6471,7 @@ struct Solver {
       if (absent.empty()) {
         saveBest();
         lastDrop = elapsed();
+        lastRouteCut = lastDrop;
         lastProgress = lastDrop;
         polishesAtCurrentK = 0;
         itSinceDrop = 0;
@@ -6513,6 +6516,7 @@ struct Solver {
           absW = &absCnt;
 
           if (bUsed < routesBefore) {
+            lastRouteCut = elapsed();
             polishesAtCurrentK = 0;
             std::fill(routeFailCnt.begin(), routeFailCnt.end(), 0);
           } else {
@@ -6529,7 +6533,12 @@ struct Solver {
           itSinceDrop = 0;
           continue;
         }
-        if (stalled > stallGiveUpSec || sinceDrop > stallGiveUpSec * 2.2) break;
+        if (stalled > stallGiveUpSec || sinceDrop > stallGiveUpSec * 2.2) {
+          // Stalled: restart the polish/drop cycle until patienceSec passes without a route drop
+          if (t - lastRouteCut >= patienceSec) break;
+          polishesAtCurrentK = 0;
+          lastProgress = lastDrop = t;
+        }
       }
 
       // ---- Specialized Fleet-Elimination Rescue Triggers (outside open journal!) ----
@@ -6852,7 +6861,8 @@ int main(int argc, char** argv) {
     double fleetDeadline = limit * P.fleet;
     double stallPolish = std::clamp(limit * 0.055, 1.2, 3.3);
     double stallGiveUp = std::clamp(limit * 0.16, 2.5, 9.6);
-    s.runFleetReduction(fleetDeadline, stallPolish, stallGiveUp, lb, true, itTotal);
+    s.runFleetReduction(fleetDeadline, stallPolish, stallGiveUp, lb, true, itTotal,
+                        0.25 * limit);
     fprintf(stderr, "frota: fim rotas=%d dist=%lld it=%lld t=%.2f\n", s.bUsed, s.bTotal,
             itTotal, elapsed());
   }
