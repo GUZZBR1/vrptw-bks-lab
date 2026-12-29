@@ -1,7 +1,7 @@
 """Lotes remotos de exploração em paralelo usando Kaggle + Colab via lab2/cluster.py.
 
 Não altera harness/ (congelado) nem lab2/. Toda solução que volta do remoto é
-re-verificada localmente com harness/verify.py; o custo declarado pelo worker é ignorado.
+re-verificada localmente com harness/verify_v2.py; o custo declarado pelo worker é ignorado.
 Instâncias de sealed/ são recusadas.
 
 Uso:
@@ -31,7 +31,7 @@ sys.path.insert(0, str(ROOT / "harness"))
 sys.path.insert(0, str(ROOT / "lab2"))
 
 import cluster  # noqa: E402
-import verify   # noqa: E402
+import verify_v2   # noqa: E402  (V2: o remoto não usa mais o verificador V1)
 
 DATA = ROOT / "data"
 STATE = ROOT / "research" / "remote_state"
@@ -244,12 +244,11 @@ def verify_ticket(ticket: str):
             name = job["instance"]
             if name not in inst_cache:
                 _, p = resolve_instance(name)
-                inst_cache[name] = verify.read_instance(p)
+                inst_cache[name] = verify_v2.read_instance(p)
             sol_name = item.get("sol_file")
             if sol_name and (shard_dir / sol_name).exists():
                 sol_text = (shard_dir / sol_name).read_text(errors="replace")
-                routes = verify.parse_solutions(sol_text)
-                ok, k, d, why = verify.check(inst_cache[name], routes)
+                ok, k, d, why = verify_v2.check_text(inst_cache[name], sol_text)
             else:
                 ok, k, d, why = False, None, None, "sem solução"
             verified.append({

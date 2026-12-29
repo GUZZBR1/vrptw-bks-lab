@@ -83,3 +83,19 @@ hipótese não se reproduziu.
    `docs/INFRA_CONGELADA.sha256` e, por protocolo, registro de mudança.
 2. Restaurar `data/` para fechar a análise de exposição de D1 nas 70 instâncias.
 3. A proposta V2 está em `docs/PROTOCOLO_V2.md`. A V1 não foi alterada.
+
+## 5. Reconciliação das contagens de execuções (atualização)
+
+A cifra de "1.095 execuções" citada anteriormente **não tem fonte**: foi um erro meu. Contagem reproduzível:
+
+| Fonte | Execuções `run` |
+|---|---|
+| `results/ledger.jsonl` (vivo) | 412 |
+| `results/snapshots/ledger.harness-v1.jsonl` | 364 |
+| `arms/A`, `arms/A2`, `arms/B`, `arms/C` | 88 + 88 + 126 + 198 = 500 |
+| Soma por arquivo | 1.276 |
+
+Causa da diferença: o snapshot é um **prefixo exato** do ledger vivo. Todas as 364 entradas têm o mesmo hash de
+cadeia no ledger vivo (`snapshot é prefixo de live: True`). Somar os dois conta cada uma duas vezes.
+
+**Total único: 912 execuções** (412 + 500), sem sobreposição entre braços e o ledger vivo.
