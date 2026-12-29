@@ -1,0 +1,32 @@
+
+XLTW-Test-n2028 k=99: 99 tentativas, 96 conjuntos desmontados distintos
+  sem lugar <=12: 0%  13-30: 27%  >30: 73%;  menor já visto 11
+  por janela: jaccard 0.02, entropia ausências 0.78, rotas tocadas 0.96, aceitação 0.09, arestas do último corte 0.34 -> 0.14, folga de tempo 7, estados repetidos 0
+  expulsos que voltam a sair em até n it: 89%; rejeição {'cabe': 5, 'capacidade': 0, 'janela': 104129, 'conflito': 0, 'ambas': 0}
+  operadores (sucesso/tentativa): {'cadeia': '0/32', 'trocacap': '0/0', 'ejprofunda': '9/32', 'aperto1': '22/142', 'aperto2': '4/72', 'ejecao': '133108631/414876309'}
+  sem lugar (medianas): após encaixe guloso 20, mínimo 17, fim 20; nunca melhoraram o início: 14/99; terminaram pior: 43/99; it. mediana até o mínimo 161 de 55424
+  regra de aceitação por contagem: 13 janelas, sobra média 19; por preço da distância: 2815 janelas, sobra média 66
+
+XLTW-Test-n2727 k=73: 139 tentativas, 110 conjuntos desmontados distintos
+  sem lugar <=12: 0%  13-30: 2%  >30: 98%;  menor já visto 21
+  por janela: jaccard 0.03, entropia ausências 0.75, rotas tocadas 1.00, aceitação 0.17, arestas do último corte 0.46 -> 0.34, folga de tempo 2, estados repetidos 0
+  expulsos que voltam a sair em até n it: 92%; rejeição {'cabe': 21, 'capacidade': 0, 'janela': 112172, 'conflito': 1511, 'ambas': 0}
+  operadores (sucesso/tentativa): {'cadeia': '0/13', 'trocacap': '0/0', 'ejprofunda': '0/13', 'aperto1': '1/69', 'aperto2': '1/26', 'ejecao': '119446615/536462316'}
+  sem lugar (medianas): após encaixe guloso 32, mínimo 28, fim 32; nunca melhoraram o início: 18/139; terminaram pior: 71/139; it. mediana até o mínimo 542 de 53056
+  regra de aceitação por contagem: 2878 janelas, sobra média 61; por preço da distância: 0 janelas, sobra média nan
+
+XTW-n1001 k=36: 23 tentativas, 20 conjuntos desmontados distintos
+  sem lugar <=12: 1%  13-30: 69%  >30: 30%;  menor já visto 9
+  por janela: jaccard 0.24, entropia ausências 0.56, rotas tocadas 0.90, aceitação 0.09, arestas do último corte 0.25 -> 0.30, folga de tempo 8, estados repetidos 0
+  expulsos que voltam a sair em até n it: 84%; rejeição {'cabe': 33, 'capacidade': 0, 'janela': 79322, 'conflito': 0, 'ambas': 0}
+  operadores (sucesso/tentativa): {'cadeia': '0/1', 'trocacap': '0/0', 'ejprofunda': '1/1', 'aperto1': '0/3', 'aperto2': '0/0', 'ejecao': '14423219/93761045'}
+  sem lugar (medianas): após encaixe guloso 21, mínimo 13, fim 21; nunca melhoraram o início: 0/23; terminaram pior: 11/23; it. mediana até o mínimo 6405 de 89344
+  regra de aceitação por contagem: 7 janelas, sobra média 19; por preço da distância: 2961 janelas, sobra média 27
+
+XTW-n701 k=26: 5 tentativas, 5 conjuntos desmontados distintos
+  sem lugar <=12: 83%  13-30: 16%  >30: 0%;  menor já visto 3
+  por janela: jaccard 0.37, entropia ausências 0.41, rotas tocadas 0.89, aceitação 0.16, arestas do último corte 0.31 -> 0.34, folga de tempo 8, estados repetidos 1
+  expulsos que voltam a sair em até n it: 86%; rejeição {'cabe': 3, 'capacidade': 0, 'janela': 29337, 'conflito': 0, 'ambas': 0}
+  operadores (sucesso/tentativa): {'cadeia': '1/99818', 'trocacap': '0/0', 'ejprofunda': '5748/99817', 'aperto1': '1960/460331', 'aperto2': '24/67359', 'ejecao': '5530924/28379294'}
+  sem lugar (medianas): após encaixe guloso 21, mínimo 6, fim 21; nunca melhoraram o início: 0/5; terminaram pior: 3/5; it. mediana até o mínimo 44080 de 175232
+  regra de aceitação por contagem: 1 janelas, sobra média 18; por preço da distância: 2991 janelas, sobra média 10

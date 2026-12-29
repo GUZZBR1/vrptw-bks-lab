@@ -29,3 +29,25 @@ A regra abaixo foi escrita antes do ensaio e não mudou.
 **Limites:** um travamento por instância; as 8 sementes medem o acaso do ramo, não o do travamento. B e D também
 descartam a deriva acumulada desde o último corte, então "troca" inclui "volta à melhor solução". 30 s pode ser pouco.
 Isto escolhe hipóteses; não prova ganho do solver.
+
+## Resultado (2026-12-29): inconclusivo nas quatro
+Primeira execução descartada sem leitura: o script dobrava o limite de tempo. Esta é a segunda, com o limite registrado.
+
+| Instância | K travado | Sem lugar ao travar | Iterações com <=12 (tentativa travada) | Cortes A / B / C / D |
+|---|---|---|---|---|
+| n701 | 26 (recorde 25) | 6 | 99% | 0/8, 0/8, 0/8, 0/8 |
+| n1001 | 36 (recorde 35) | 24 | 0% | 0/8, 0/8, 0/8, 0/8 |
+| n2028 | 99 (sem referência) | 111 | 0% | 0/8, 0/8, 0/8, 0/8 |
+| n2727 | 73 (sem referência) | — | — | não travou pelo critério antes do prazo da fase; processo encerrado depois disso |
+
+Nenhum ramo cortou: a regra registrada não distingue (a) de (b). Em n2028 e n2727 não se sabe se K-1 é viável.
+
+### Exploratório (não pré-registrado; `research/fleet_diag/results/`)
+- **Contra (a) como causa geral:** o código já fez 5, 23, 99 e 139 tentativas no K que resistiu. Só n701 passa a maior
+  parte do tempo com <=12 sem lugar, e lá trocar (B) não ajudou.
+- **A sobra cresce durante a busca.** Em n2028 a mediana é 20 logo após o encaixe guloso e o mínimo de cada tentativa
+  sai em 161 iterações (mediana) de 55 mil; a média durante a busca é 66. Os ramos que partiram de 20 (B, D) e de 111
+  (A, C) terminaram todos entre 80 e 91 em média: parece um equilíbrio da regra de aceitação, não do ponto de partida.
+  n2727 deriva igual (28 na melhor, 61 em média), e lá a regra ativa é a de contagem, não a de preço.
+- 84% a 92% das entradas no conjunto são clientes que tinham saído havia até n iterações: vaivém de expulsões.
+- Quase toda rejeição é por janela de tempo, não por capacidade.
