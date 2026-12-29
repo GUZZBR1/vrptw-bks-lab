@@ -53,4 +53,4 @@ Use a média por caso: a soma dos ganhos é dominada por um único caso.
 - Arquivos escritos por código não confiável: leia só com `harness/safefs.py` (atalhos já vazaram um segredo).
 - Todo processo que espera outro precisa de prazo.
 - Os 4 "núcleos" de um kernel do Kaggle são 2 físicos; com 2 solvers por núcleo, a nota sob limite de tempo muda.
-- O cabeçalho `NAME` dos casos de `lab2` ainda mostra a instância de origem (defeito conhecido, a corrigir).
+- `lab2/env.py prepare` anonimiza NAME e remove COMMENT. Verifique estados antigos antes de reutilizá-los.

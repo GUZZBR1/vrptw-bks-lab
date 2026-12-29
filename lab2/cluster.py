@@ -6,6 +6,8 @@ e credenciais ficam aqui. O que volta é saída não confiável: serve à pesqui
 """
 import base64
 import io
+import math
+import secrets
 import json
 import shutil
 import subprocess
@@ -16,6 +18,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path, PurePosixPath
 
 import safefs
+from persistence import save_json
 
 KAGGLE = shutil.which("kaggle") or str(Path.home() / ".local/bin/kaggle")
 COLAB = shutil.which("colab") or str(Path.home() / ".local/bin/colab")
@@ -64,7 +67,7 @@ if colab:
                            capture_output=True, text=True, **extra).stdout
     if check.strip() != "FECHADA":
         raise SystemExit("rede não foi fechada; o script não será executado")
-start = time.time()
+start = time.monotonic()
 with open("/tmp/stdout", "w") as out:
     p = subprocess.Popen([sys.executable, "-u", "script.py", str(JOB["shard"]), str(JOB["shards"])], cwd="/tmp/work",
                          stdout=out, stderr=subprocess.STDOUT, start_new_session=True, **extra)
@@ -84,7 +87,7 @@ for folder, _, names in os.walk("/tmp/work/out"):
             total += os.path.getsize(path)
             files[os.path.relpath(path, "/tmp/work/out")] = base64.b64encode(open(path, "rb").read()).decode()
 text = open("/tmp/stdout", errors="replace").read()[-20000:]
-result = dict(code=code, seconds=time.time() - start, stdout=text, files=files, cpus=os.cpu_count())
+result = dict(run=JOB["run"], code=code, seconds=time.monotonic() - start, stdout=text, files=files, cpus=os.cpu_count())
 if colab:
     for pid in os.listdir("/proc"):  # nada do lote sobrevive para o próximo
         try:
@@ -105,6 +108,28 @@ def finished(status):
     return any(f"kernelworkerstatus.{x}" in status.lower() for x in ("complete", "error", "cancel"))
 
 
+def validate_result(r, run, timeout):
+    if not isinstance(r, dict) or r.get('run') != run or type(r['code']) is not int:
+        raise ValueError('resultado inesperado')
+    seconds, cpus = r['seconds'], r['cpus']
+    if (type(seconds) not in (float, int) or not math.isfinite(seconds) or not 0 <= seconds <= timeout + 180
+            or type(cpus) is not int or not 1 <= cpus <= 256 or not isinstance(r['stdout'], str)
+            or not isinstance(r['files'], dict)):
+        raise ValueError('medição inválida')
+    files, total = {}, 0
+    for rel, data in list(r['files'].items())[:200]:
+        path = PurePosixPath(rel)
+        if (not path.parts or path.is_absolute() or '..' in path.parts or '\0' in rel
+                or path.parts[0] == 'stdout.txt' or not isinstance(data, str)
+                or any(p == path or p in path.parents or path in p.parents for p in files)):
+            raise ValueError('arquivo inválido')
+        files[path] = base64.b64decode(data, validate=True)
+        total += len(files[path])
+        if total > 2 << 20:
+            raise ValueError('saída grande demais')
+    return files
+
+
 class Cluster:
     def __init__(self, state, cases):
         self.dir = state / "remote"  # montado somente leitura no kernel local, em /tmp/remote
@@ -116,7 +141,7 @@ class Cluster:
         return json.loads(self.book.read_text()) if self.book.exists() else {"tickets": {}, "spent": 0.0, "owner": None}
 
     def save(self, book):
-        self.book.write_text(json.dumps(book))
+        save_json(self.book, book)
 
     def cli(self, *args):
         p = subprocess.run([KAGGLE, *args], capture_output=True, text=True, timeout=180)
@@ -179,9 +204,16 @@ class Cluster:
         entry = book["tickets"][ticket] = dict(timeout=timeout, script=script, t=time.time(), shards=[])
         errors = []
 
-        def push(pair):
-            shard, slot = pair
-            job = dict(zip=data, shard=shard, shards=shards, timeout=timeout, colab=not slot.startswith("kaggle"), no_net=NO_NET)
+        for shard, slot in enumerate(free[:shards]):
+            slug = (f"{owner}/lab-worker-{slot.split('-')[1]}" if slot.startswith('kaggle') else
+                    str(self.book.parent / 'colab' / f'{ticket}-{shard}.log'))
+            entry['shards'].append(dict(shard=shard, slot=slot, slug=slug, done=False,
+                                        run=secrets.token_hex(16), status='reserved'))
+        self.save(book)
+
+        def push(item):
+            shard, slot = item['shard'], item['slot']
+            job = dict(run=item['run'], zip=data, shard=shard, shards=shards, timeout=timeout, colab=not slot.startswith("kaggle"), no_net=NO_NET)
             if job["colab"]:
                 folder = self.book.parent / "colab"
                 folder.mkdir(exist_ok=True)
@@ -190,7 +222,7 @@ class Cluster:
                 with open(log, "w") as f:
                     subprocess.Popen([COLAB, "exec", "-s", slot, "-f", str(script_file), "--timeout", str(timeout + 120)],
                                      stdin=subprocess.DEVNULL, stdout=f, stderr=subprocess.STDOUT, start_new_session=True)
-                return shard, slot, str(log), "successfully pushed"
+                return "successfully pushed"
             with tempfile.TemporaryDirectory() as tmp:
                 (Path(tmp) / "run.py").write_text(WORKER.replace("__JOB__", repr(job)))
                 number = slot.split("-")[1]
@@ -199,16 +231,22 @@ class Cluster:
                     id=slug, title=f"lab-worker-{number}", code_file="run.py", language="python", kernel_type="script",
                     is_private="true", enable_gpu="false", enable_internet="false", dataset_sources=[],
                     competition_sources=[], kernel_sources=[])))
-                return shard, slot, slug, self.cli("kernels", "push", "-p", tmp, "--timeout", str(timeout + 180))
+                return self.cli("kernels", "push", "-p", tmp, "--timeout", str(timeout + 180))
 
         with ThreadPoolExecutor(SLOTS + COLAB_SLOTS) as ex:
-            for shard, slot, slug, out in ex.map(push, zip(range(shards), free)):
+            futures = [(item, ex.submit(push, item)) for item in entry['shards']]
+            for item, future in futures:
+                try:
+                    out = future.result()
+                except (OSError, subprocess.SubprocessError) as exc:
+                    out = type(exc).__name__
                 if "successfully pushed" in out:
-                    entry["shards"].append(dict(shard=shard, slot=slot, slug=slug, done=False))
+                    item['status'] = 'submitted'
                 else:
+                    item['status'] = 'unknown'
                     errors.append(out[-200:])
-        self.save(book)
-        return f"{ticket}: {len(entry['shards'])} de {shards} kernels lançados ({[s['slot'] for s in entry['shards']]})" + (f"; falhas: {errors}" if errors else "")
+                self.save(book)
+        return f"{ticket}: {shards - len(errors)} de {shards} kernels lançados" + (f"; incertos: {errors}" if errors else "")
 
     def fetch(self, shard, ticket, book, timeout):
         dest = self.dir / ticket / f"shard{shard['shard']}"
@@ -216,33 +254,41 @@ class Cluster:
         lost = dict(code=None, seconds=timeout, stdout="(o kernel não devolveu resultado)", files={})
         if shard["slot"].startswith("kaggle"):
             with tempfile.TemporaryDirectory() as tmp:
-                self.cli("kernels", "output", shard["slug"], "-p", tmp)
                 try:
+                    self.cli("kernels", "output", shard["slug"], "-p", tmp)
                     r = json.loads(safefs.read_bytes(tmp, "result.json"))
-                except (OSError, ValueError):
+                except (OSError, ValueError, subprocess.SubprocessError):
                     r = lost
         else:
-            text = Path(shard["slug"]).read_text(errors="replace")
+            log = Path(shard["slug"])
+            text = log.read_text(errors="replace") if log.exists() else ""
             try:
                 r = json.loads(base64.b64decode(text.split("@@RESULTADO@@")[1].split("@@FIM@@")[0].replace("\n", "")))
             except (IndexError, ValueError):
                 r = dict(lost, stdout="(a sessão não devolveu resultado)\n" + text[-1500:])
+        try:
+            files = validate_result(r, shard.get('run'), timeout)
+        except (KeyError, TypeError, ValueError, OverflowError):
+            r, files = lost, {}
         saved = []
-        for rel, data in list(r["files"].items())[:200]:
-            path = PurePosixPath(rel)
-            if not path.is_absolute() and ".." not in path.parts:
-                (dest / path).parent.mkdir(parents=True, exist_ok=True)
-                (dest / path).write_bytes(base64.b64decode(data))
-                saved.append(rel)
+        for rel, data in files.items():
+            (dest / rel).parent.mkdir(parents=True, exist_ok=True)
+            (dest / rel).write_bytes(data)
+            saved.append(str(rel))
         (dest / "stdout.txt").write_text(r["stdout"])
-        shard.update(done=True, code=r["code"], seconds=r["seconds"], files=saved)
+        shard.update(done=True, status="lost" if r is lost else "completed", code=r["code"], seconds=r["seconds"], files=saved)
         book["spent"] += r["seconds"] * max(1, r.get("cpus", 2 * CORES) // 2)  # núcleos físicos
 
     def ready(self, shard, ticket_entry):
-        if shard["slot"].startswith("kaggle"):
-            return finished(self.cli("kernels", "status", shard["slug"]))
         late = time.time() - ticket_entry["t"] > ticket_entry["timeout"] + 180
-        return "@@FIM@@" in Path(shard["slug"]).read_text(errors="replace") or late
+        if shard["slot"].startswith("kaggle"):
+            try:
+                status = self.cli("kernels", "status", shard["slug"])
+                return finished(status) or (late and 'kernelworkerstatus.' not in status.lower())
+            except (OSError, subprocess.SubprocessError):
+                return late
+        log = Path(shard["slug"])
+        return late or (log.exists() and "@@FIM@@" in log.read_text(errors="replace"))
 
     def collect(self, ticket, wait=600):
         book = self.load()
