@@ -12,6 +12,7 @@ import hashlib
 import json
 import os
 import random
+import secrets
 import select
 import shutil
 import signal
@@ -24,6 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "harness"))
+from persistence import save_json
 import cluster  # noqa: E402
 import procs  # noqa: E402
 import safefs  # noqa: E402
@@ -52,7 +54,7 @@ def load(path, default):
 def spend(seconds):
     path = SECRET / "spent.json"
     total = load(path, 0.0) + seconds
-    path.write_text(json.dumps(total))
+    save_json(path, total)
     return total
 
 
@@ -93,7 +95,8 @@ def prepare():
         (folder / f"{name}.vrp").write_text(_sanitize_vrp(raw_vrp, name))
         shutil.copy(ROOT / "research/cases" / f"{cid}.old.sol", folder / f"{name}.old.sol")
         meta[name] = dict(part=part, origem=cid, antigo=rows[cid]["antigo"], alvo=rows[cid]["alvo"])
-    (SECRET / "meta.json").write_text(json.dumps(meta, indent=1))
+    validate(meta)
+    save_json(SECRET / "meta.json", meta)
     shutil.copy(ROOT / "core/sisr.cpp", WORK / "sisr.cpp")
 
 
@@ -136,20 +139,40 @@ def build(text):
     return out
 
 
-def evaluate(text, part, limit, seeds):
-    binary = build(text)
-    meta = load(SECRET / "meta.json", {})
-    folder = CASES / "dev" if part == "dev" else SECRET / "confirm"
+def validate(meta):
+    counts = {part: sum(m['part'] == part for m in meta.values()) for part in ('dev', 'confirm')}
+    if len(meta) != 36 or counts != {'dev': 24, 'confirm': 12}:
+        raise ValueError('partição incompleta: esperado 24 dev e 12 confirm')
+    for m in meta.values():
+        k, d = m['antigo']
+        kt, dt = m['alvo']
+        if k != kt or not 0 < dt < d:
+            raise ValueError('alvo incompatível com recuperação de distância')
+    return meta
+
+
+def metadata():
+    return validate(load(SECRET / 'meta.json', {}))
+
+
+def evaluate(text, part, limit, seeds, *, replay=None, binary=None):
+    seeds = tuple(seeds)
+    meta = metadata()
     jobs = [(n, s) for n, m in sorted(meta.items()) if m["part"] == part for s in seeds]
+    if not jobs or len(set(jobs)) != len(jobs):
+        raise ValueError('lote vazio ou repetido')
+    binary = binary or build(text)
+    folder = CASES / "dev" if part == "dev" else SECRET / "confirm"
     free = list(_physical)  # o kernel do agente está congelado: o juiz usa todos os núcleos físicos
 
     def one(job):
         name, seed = job
+        permutation = secrets.randbits(128) if replay is None else replay[job]
         core = free.pop()
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 tmp = Path(tmp)
-                J = relabel(folder, name, tmp, random.Random(f"{name}-{seed}-{time.time_ns()}"))
+                J = relabel(folder, name, tmp, random.Random(permutation))
                 shutil.copy(binary, tmp / "solver")
                 cmd = sandbox.limits(cpu_s=limit + 10) + ["taskset", "-c", str(core)] + jail("--bind", str(tmp), "/tmp/job") + [
                     "/tmp/job/solver", "/tmp/job/instance.vrp", str(limit), str(seed), "--init", "/tmp/job/init.sol"]
@@ -157,23 +180,32 @@ def evaluate(text, part, limit, seeds):
                 try:
                     code, out, err = sandbox.run(cmd, limit + 5)
                 except subprocess.TimeoutExpired:
-                    return dict(case=name, seed=seed, ok=False, why="estourou o tempo", wall=limit + 5)
+                    return dict(case=name, seed=seed, permutation=permutation, ok=False, why="estourou o tempo", wall=limit + 5)
                 wall = time.monotonic() - start
                 ok, k, d, why = verify.check(J, verify.parse_solutions(out))
                 if wall > limit * 1.05 + 1:
                     ok, why = False, "estourou o tempo"
-                return dict(case=name, seed=seed, ok=ok, k=k, d=d, why=why if ok or code == 0 else err[-200:], wall=wall)
+                return dict(case=name, seed=seed, permutation=permutation, ok=ok, k=k, d=d, why=why if ok or code == 0 else err[-200:], wall=wall)
         finally:
             free.append(core)
 
     with ThreadPoolExecutor(len(_physical)) as ex:
-        return list(ex.map(one, jobs))
+        results = list(ex.map(one, jobs))
+    if [(r['case'], r['seed']) for r in results] != jobs:
+        raise ValueError('lote incompleto')
+    return results
 
 
 def score(results):
     """Parcela do ganho conhecido recuperada em cada caso (0 a 100%), com o mesmo peso para todos.
     O alvo de cada caso nunca é devolvido ao agente."""
-    meta = load(SECRET / "meta.json", {})
+    meta = metadata()
+    if not results:
+        raise ValueError('avaliação vazia')
+    part = meta[results[0]['case']]['part']
+    expected = {(name, r['seed']) for name, m in meta.items() if m['part'] == part for r in results}
+    if len(results) != len(expected) or {(r['case'], r['seed']) for r in results} != expected:
+        raise ValueError('cobertura incompleta ou repetida')
     rows, by = [], {}
     for r in results:
         m = meta[r["case"]]
@@ -184,7 +216,7 @@ def score(results):
             part = 1 if r["k"] < k0 else min(1, gain / (d0 - d1))
         by.setdefault(r["case"], []).append(part)
         rows.append(dict(r, antigo=[k0, d0], ganho=gain, parcela=part))
-    return 100 * sum(sum(v) / len(v) for v in by.values()) / max(1, len(by)), rows
+    return 100 * sum(sum(v) / len(v) for v in by.values()) / len(by), rows
 
 
 def report(rows, pct):
@@ -204,15 +236,20 @@ def report(rows, pct):
 def tool_evaluate(source, time_limit=10, seeds=2):
     time_limit, seeds = min(30.0, max(1.0, float(time_limit))), min(2, max(1, int(seeds)))
     text = safefs.read_bytes(WORK, source)
-    n = sum(m["part"] == "dev" for m in load(SECRET / "meta.json", {}).values())
-    if load(SECRET / "spent.json", 0.0) + n * seeds * time_limit > BUDGET:
-        return "recusado: orçamento de CPU insuficiente"
-    KERNEL.pause()  # processos deixados em segundo plano não disputam núcleos com o juiz
+    n = sum(m["part"] == "dev" for m in metadata().values())
+    reserve = n * seeds * (time_limit + 5)
     try:
-        pct, rows = score(evaluate(text, "dev", time_limit, range(1, seeds + 1)))
+        KERNEL.pause()
+        if load(SECRET / "spent.json", 0.0) + reserve > BUDGET:
+            return "recusado: orçamento de CPU insuficiente"
+        binary = build(text)
+        # A failed/interrupted batch retains its reservation; never refund unknown work.
+        spend(reserve)
+        results = evaluate(text, "dev", time_limit, range(1, seeds + 1), binary=binary)
+        pct, rows = score(results)
+        spend(sum(r["wall"] for r in rows) - reserve)
     finally:
         KERNEL.resume()
-    spend(sum(r["wall"] for r in rows))
     digest = hashlib.sha256(text).hexdigest()[:16]
     with open(SECRET / "log.jsonl", "a") as f:
         f.write(json.dumps(dict(t=time.time(), source=source, sha=digest, time=time_limit, seeds=seeds, pct=pct, rows=rows)) + "\n")
@@ -393,11 +430,11 @@ if __name__ == "__main__":
         text = (SECRET / "reference.cpp").read_bytes()
         for part, seeds in (("dev", (1, 2)), ("confirm", (1, 2, 3, 4))):
             pct, rows = score(evaluate(text, part, 30, seeds))
-            (SECRET / f"baseline-{part}.json").write_text(json.dumps(dict(pct=pct, rows=rows)))
+            save_json(SECRET / f"baseline-{part}.json", dict(pct=pct, rows=rows))
             print(part, report(rows, pct).splitlines()[0])
     elif cmd == "confirm":
         pct, rows = score(evaluate(safefs.read_bytes(WORK, sys.argv[2]), "confirm", 30, (1, 2, 3, 4)))
-        (SECRET / f"confirm-{sys.argv[3]}.json").write_text(json.dumps(dict(pct=pct, rows=rows)))
+        save_json(SECRET / f"confirm-{sys.argv[3]}.json", dict(pct=pct, rows=rows))
         print(report(rows, pct))
     elif not cmd:
         serve()
