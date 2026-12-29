@@ -1,0 +1,166 @@
+[
+  {
+    "instance": "XLTW-Test-n1048",
+    "time": 60,
+    "seed": 1,
+    "args": [],
+    "tag": "baseline",
+    "pair_id": 0
+  },
+  {
+    "instance": "XLTW-Test-n1048",
+    "time": 60,
+    "seed": 1,
+    "args": [
+      "--stall",
+      "0.05"
+    ],
+    "tag": "stall_005",
+    "pair_id": 0
+  },
+  {
+    "instance": "XLTW-Test-n1048",
+    "time": 60,
+    "seed": 1,
+    "args": [
+      "--interleave",
+      "1"
+    ],
+    "tag": "interleave",
+    "pair_id": 0
+  },
+  {
+    "instance": "XLTW-Test-n1048",
+    "time": 60,
+    "seed": 1,
+    "args": [
+      "--eject",
+      "0"
+    ],
+    "tag": "no_eject",
+    "pair_id": 0
+  },
+  {
+    "instance": "XLTW-Test-n1048",
+    "time": 60,
+    "seed": 2,
+    "args": [],
+    "tag": "baseline",
+    "pair_id": 1
+  },
+  {
+    "instance": "XLTW-Test-n1048",
+    "time": 60,
+    "seed": 2,
+    "args": [
+      "--stall",
+      "0.05"
+    ],
+    "tag": "stall_005",
+    "pair_id": 1
+  },
+  {
+    "instance": "XLTW-Test-n1048",
+    "time": 60,
+    "seed": 2,
+    "args": [
+      "--interleave",
+      "1"
+    ],
+    "tag": "interleave",
+    "pair_id": 1
+  },
+  {
+    "instance": "XLTW-Test-n1048",
+    "time": 60,
+    "seed": 2,
+    "args": [
+      "--eject",
+      "0"
+    ],
+    "tag": "no_eject",
+    "pair_id": 1
+  },
+  {
+    "instance": "XLTW-Test-n2028",
+    "time": 60,
+    "seed": 1,
+    "args": [],
+    "tag": "baseline",
+    "pair_id": 2
+  },
+  {
+    "instance": "XLTW-Test-n2028",
+    "time": 60,
+    "seed": 1,
+    "args": [
+      "--stall",
+      "0.05"
+    ],
+    "tag": "stall_005",
+    "pair_id": 2
+  },
+  {
+    "instance": "XLTW-Test-n2028",
+    "time": 60,
+    "seed": 1,
+    "args": [
+      "--interleave",
+      "1"
+    ],
+    "tag": "interleave",
+    "pair_id": 2
+  },
+  {
+    "instance": "XLTW-Test-n2028",
+    "time": 60,
+    "seed": 1,
+    "args": [
+      "--eject",
+      "0"
+    ],
+    "tag": "no_eject",
+    "pair_id": 2
+  },
+  {
+    "instance": "XLTW-Test-n2028",
+    "time": 60,
+    "seed": 2,
+    "args": [],
+    "tag": "baseline",
+    "pair_id": 3
+  },
+  {
+    "instance": "XLTW-Test-n2028",
+    "time": 60,
+    "seed": 2,
+    "args": [
+      "--stall",
+      "0.05"
+    ],
+    "tag": "stall_005",
+    "pair_id": 3
+  },
+  {
+    "instance": "XLTW-Test-n2028",
+    "time": 60,
+    "seed": 2,
+    "args": [
+      "--interleave",
+      "1"
+    ],
+    "tag": "interleave",
+    "pair_id": 3
+  },
+  {
+    "instance": "XLTW-Test-n2028",
+    "time": 60,
+    "seed": 2,
+    "args": [
+      "--eject",
+      "0"
+    ],
+    "tag": "no_eject",
+    "pair_id": 3
+  }
+]

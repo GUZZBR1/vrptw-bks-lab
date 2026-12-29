@@ -1,42 +1,80 @@
 # VRPTW BKS Lab
 
-Experimentos para melhorar soluções conhecidas de roteamento com janelas de tempo.
-O objetivo é lexicográfico: primeiro menos veículos, depois menor distância.
-O [verificador independente](harness/verify.py) recalcula viabilidade e distância, sem confiar no custo declarado.
+Laboratório para tentar **melhorar soluções conhecidas** (BKS) de roteamento de veículos com janelas de tempo (VRPTW), usando o [CVRPLib BKS Challenge](https://galgos.inf.puc-rio.br/cvrplib/en/challenges/3/overview) como referência.
 
-## Começar sem gastar recursos externos
+> Leitura rápida (3 min): esta página e depois [docs/METODOLOGIA.md](docs/METODOLOGIA.md).
 
-Linux, Python 3.11+, GNU Make, coreutils e g++ com C++17. Os testes offline usam apenas a biblioteca padrão e arquivos versionados.
+## O problema em termos simples
 
-```sh
-make check         # hashes da infraestrutura, testes offline e sintaxe dos dois solvers
-make test          # somente tests/; serviços remotos simulados
-make doctor        # lista executáveis encontrados e pré-requisitos ausentes
+- Há um **depósito** e vários **clientes**. Cada cliente tem uma **demanda** e uma **janela de tempo** `[e, l]`: o veículo pode chegar antes de `e` (espera), mas não depois de `l`.
+- Cada veículo tem **capacidade** `Q`. Ele sai do depósito, atende clientes em sequência e volta ao depósito. Cada rota é um veículo.
+- Uma solução é **viável** se todos os clientes são atendidos, nenhuma rota passa da capacidade e nenhum cliente é atendido fora da janela.
+- O critério é **lexicográfico**: primeiro **menos veículos**; em empate, **menor distância total**.
+- Uma **BKS** (melhor solução conhecida) é a melhor solução pública para uma instância. O desafio é encontrar uma solução melhor que a BKS, ou seja, com menos rotas ou, com o mesmo número de rotas, menor distância.
+
+## Arquitetura
+
+```mermaid
+flowchart TB
+    subgraph Congelado["Congelado (SHA-256)"]
+      core["core/ · SISR e DEC<br/>referências"]
+      harness["harness/ · juiz, verify.py,<br/>sandbox, ledger"]
+    end
+    subgraph Lab["Laboratório"]
+      lab2["lab2/ · recuperação<br/>36 casos: 24 dev / 12 confirm<br/>juiz, MCP, Kaggle/Colab"]
+      research["research/ e docs/ · medições<br/>investigação, pré-registros"]
+      exp["workspace/exp/, arms/, results/<br/>variantes e histórico"]
+    end
+    sealed[("sealed/ · holdout lacrado<br/>uso único, no fim")]
+
+    lab2 -- "nota do juiz local" --> harness
+    lab2 -- "subproblemas de rotas" --> core
+    exp -. "não substitui" .-> core
+    research -- "pré-registro antes de rodar" --> lab2
+    sealed -. "proibido no desenvolvimento" .- lab2
 ```
 
-Não execute descoberta de testes na raiz: scripts históricos de integração têm efeitos colaterais.
-`lab2/test_cluster.py` usa Kaggle e Colab reais; `lab2/run.py` e `harness/agent.py` gastam créditos. Não execute sem autorização. Não rode a avaliação lacrada para desenvolvimento.
+| Diretório | O que é | Pode editar? |
+|---|---|---|
+| `core/` | Solvers de referência: SISR (remover e reinserir clientes) e DEC (decomposição por rotas). | Não (congelado) |
+| `harness/` | Juiz independente de instâncias completas, sandbox, estatística e ledger. | Não (congelado) |
+| `lab2/` | Recuperação de melhorias históricas em subproblemas. Não alterar durante uma rodada (`pgrep -f lab2/run.py`). | Sim, fora de rodadas |
+| `research/`, `docs/` | Medições, scripts, investigação e pré-registros. | Sim |
+| `workspace/exp/`, `arms/`, `results/` | Variantes e histórico de experimentos. | Sim, como histórico |
+| `sealed/` | Holdout final, avaliado uma única vez. | **Nunca** para desenvolvimento |
 
-## Onde trabalhar
+Para o fluxo de trabalho, as regras completas e as restrições de execução, veja [AGENTS.md](AGENTS.md).
 
-| Caminho | Finalidade |
-|---|---|
-| `core/sisr.cpp`, `core/dec.cpp` | referências congeladas: remoção/reinserção e decomposição por rotas |
-| `harness/` | juiz de instâncias completas, congelado; mudanças de protocolo exigem nova versão |
-| `lab2/` | recuperação de melhorias históricas em 24 casos de desenvolvimento e 12 de confirmação |
-| `research/`, `docs/` | medições, [investigação](docs/INVESTIGACAO.md) e [pré-registro](docs/PREREGISTRO_RECUPERACAO.md) |
-| `arms/`, `results/`, `workspace/exp/` | histórico experimental e variantes, não substitutos das referências |
+## Começo rápido
 
-## Preparação local
+Você precisa de Linux, Python 3.11+, GNU Make e g++ com C++17. Os testes offline usam só a biblioteca padrão e arquivos versionados.
 
-Para o laboratório de recuperação, instale também `bwrap`, `prlimit` e `taskset` com suporte a namespaces Linux. `python3 lab2/env.py prepare` cria um estado novo em `lab2/state/` usando `research/cases`, `recovery.json` e `classic_sweep.json`. Para outro estado, exporte `LAB2_STATE` com caminho absoluto ainda inexistente. Não compartilhe o mesmo estado entre juízes. Não publique o diretório `judge/`. A preparação atual substitui NAME e remove COMMENT; estados antigos não são migrados.
+```sh
+make check    # hashes da infraestrutura, testes offline e sintaxe dos solvers
+make test     # só tests/, com serviços remotos simulados
+make doctor   # lista ferramentas encontradas e pré-requisitos ausentes
+```
 
-Para instâncias completas, obtenha XTW e XLTW-Test da CVRPLib fora do Git: `data/xtw/*.vrp`, `data/xtw_bks/*.sol`, `data/xltw_test/*.vrp` e a tabela de referência `data/xtw_bks_table.json` do experimento. Esses dados não são necessários para `make check`. A referência PyVRP requer `pyvrp` em ambiente virtual. Veja [AGENTS.md](AGENTS.md) para compilação e restrições.
+`make check` não gasta créditos e não toca nos arquivos congelados. Não rode descoberta de testes na raiz: scripts antigos de integração têm efeitos colaterais.
 
-## Interpretação, orçamento e repetição
+**Antes de rodar algo que custa dinheiro ou tempo remoto:**
 
-Cada caso pesa igualmente: calcula-se a fração da redução conhecida (limitada a 100%), depois a média entre sementes e por fim entre casos. Menos rotas vale 100%; execução inválida vale zero. A soma das distâncias favoreceria casos com ganhos grandes.
+- `lab2/test_cluster.py` usa Kaggle e Colab de verdade.
+- `lab2/run.py` e `harness/agent.py` gastam créditos de LLM.
+- Ambos exigem autorização explícita.
 
-- `lab2/env.py`: reserva por execução o limite solicitado mais 5 s antes de lançar o lote. Após validação, cobra o tempo de parede medido em um núcleo por execução. Uma interrupção sem resultados completos mantém a reserva inteira. Compilação fica fora dessa cobrança. A CPU do kernel é contabilizada separadamente no mesmo saldo.
-- `lab2/cluster.py`: reserva por shard o timeout vezes dois núcleos. Na coleta, cobra segundos × metade das CPUs lógicas (mínimo um núcleo); resultados ausentes, inválidos ou de outro lote custam a reserva. Após interrupção, consulte `judge/cluster.json` e colete o ticket existente antes de reenviar. Reservas não são garantia de limite rígido se a máquina tiver mais núcleos ou houver atraso.
-- Novas linhas privadas de `judge/log.jsonl` contêm `rows` com `permutation`. Para reproduzir os **dados de entrada** no processo confiável, passe `replay={(r['case'], r['seed']): r['permutation'] for r in rows}` a `env.evaluate` com o mesmo fonte, partição, limite e sementes. Não exponha esse mapa ao agente. O relógio e o hardware ainda podem alterar os resultados. Registros anteriores sem esse campo não permitem repetição exata.
+Para o laboratório de recuperação, instale também `bwrap`, `prlimit` e `taskset`. Depois, `python3 lab2/env.py prepare` cria um estado novo em `lab2/state/`. Os dados completos (XTW e XLTW-Test da CVRPLib) não estão no Git; veja a seção de preparação em [AGENTS.md](AGENTS.md).
+
+## Como ler os resultados
+
+- **Cada caso pesa igual.** Para cada caso, mede-se a fração da melhoria conhecida que foi recuperada (no máximo 100%). Depois faz-se a média entre sementes e entre casos. Um caso com ganho grande não domina o resultado.
+- **Menos rotas vale 100%.** Execução inválida vale zero.
+- **Orçamento curto não prova nada sozinho.** Em instâncias grandes, 60 s a 300 s podem inverter o ranking enquanto a frota ainda cai. O orçamento oficial é `1,8·n` s.
+
+## Onde estão os resultados
+
+- [Investigação: por que as soluções públicas são difíceis de melhorar](docs/INVESTIGACAO.md)
+- [Pré-registro e resultado do teste com LLM](docs/PREREGISTRO_RECUPERACAO.md) e [resultado](docs/RESULTADO_RECUPERACAO.md)
+- [Profiling do SISR em n ≥ 5 mil](research/profiling/ISSUE3_PROFILING.md)
+- [Correlação de ranking entre orçamentos](research/issue4/README.md)
+- [Metodologia completa](docs/METODOLOGIA.md)
