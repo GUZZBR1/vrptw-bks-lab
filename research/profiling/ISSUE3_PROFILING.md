@@ -22,7 +22,7 @@
 |---|---:|---:|---|
 | `Instance::raw(int, int)` (L46) | 143.311.485 | 101.303.595 | **Desativação da matriz em `n > 5000` (L88):** `if (n <= 5000)` impede `mat`, forçando `hypot()` em ponto flutuante em todo acesso a distância. |
 | `Instance::d(int, int)` (L50) | 100.250.841 | 100.680.525 | ~100M chamadas só na inicialização de `n10001`. |
-| `Solver::buildNeighbors()` (L139) | 1 (`2,74 s` total) | 1 (`7,96 s` total)* | Loop `O(n²)` sem `tmp.reserve(in.n)` (`_M_realloc_insert`: **25,6M** em `n5061`, **100M** em `n10001`!) + `partial_sort` de `n` pares `pair<double,int>`. |
+| `Solver::buildNeighbors()` (L139) | 1 (`2,74 s` total) | 1 (`7,96 s` total)* | Loop `O(n²)` com `partial_sort` de `n` pares `pair<double,int>`. *(Nota: `tmp` é declarado **fora** do loop e só recebe `tmp.clear()`, que preserva a capacidade — portanto ele só realoca `~log2(n) ≈ 14` vezes na primeira iteração. As `25,6M` / `100M` chamadas atribuídas a `_M_realloc_insert` são artefato de instrumentação do `gprof` com `-fno-inline`.)* |
 | `Solver::findInsertion(int)` (L248) | 437.471 | — | Varre vizinhos granulares + `consider()` (48,8M chamadas em `n5061`). |
 | `Solver::tryEject(...)` (L377) | 40.741 | — | Segundo maior custo de busca durante a fase de frota em `n5061`. |
 | `Solver::refresh(int)` (L183) | 474.603 | — | Recálculo linear `O(|r|)` dos vetores `E`/`L` após cada mudança na rota. |
@@ -32,7 +32,7 @@
 ## Gargalos e oportunidades concretas de aceleração (CPU / SIMD / GPU)
 1. **Matriz de distâncias para `n = 10.000`:** `10001² × 2 bytes (uint16_t)` ocupa apenas **~200 MB** de RAM — cabe folgado tanto no PC quanto no Kaggle/Colab. Remover o limite `n <= 5000` (ou torná-lo `n <= 15000`) elimina `hypot()` no loop interno.
 2. **`buildNeighbors()` (L139):**
-   - Adicionar `tmp.reserve(in.n)` (elimina 100M de realocações/checagens de capacidade).
+   - Adicionar `tmp.reserve(in.n)` (evita apenas as `~log2(n) ≈ 14` realocações iniciais; `tmp` já é reaproveitado entre iterações via `tmp.clear()`).
    - Usar `std::nth_element` antes de ordenar apenas os `K=100` melhores (ou manter um max-heap fixo de tamanho `K`), evitando `partial_sort` sobre `10.000` elementos.
    - Calcular a proximidade `prox()` com `float`/`int` e vetorização SIMD (`-mavx2` / `#pragma omp simd`) em vez de `double` + lambda.
 3. **Cache locality em `refresh(r)` e `consider()`:**

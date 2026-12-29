@@ -206,5 +206,9 @@
       "spearman": 0.4,
       "kendall": 0.3333
     }
+  },
+  "statistical_caveats": {
+    "sample_size": "As correlações contra o orçamento cheio (1885 s em n1048 / 3649 s em n2028) usam apenas N = 4 variantes e 1 semente (s1), resultando em baixo poder estatístico: mesmo ρ = 1.0 com N = 4 tem p ≈ 0.083 (2 / 4!, teste bilateral).",
+    "seed_variance_n1048_300s": "Em XLTW-Test-n1048 s2 (300 s), stall_005 ficou em #3 (8, 52078), atrás de interleave (#1, 8, 51576) e baseline (#2, 8, 51782) — diferente de s1 (300 s), onde stall_005 ficou em #1 (8, 51526)."
   }
 }
