@@ -19,3 +19,4 @@ arms/*/ipc/
 *.gcda
 *.log
 .env
+/solver

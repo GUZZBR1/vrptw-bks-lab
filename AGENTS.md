@@ -8,6 +8,7 @@ formula hipóteses, escreve algoritmos e mede resultados. Responda ao usuário e
 | Caminho | O que é |
 |---|---|
 | `core/sisr.cpp`, `core/dec.cpp` | solvers clássicos (ruin-and-recreate; decomposição por grupos de rotas) |
+| `workspace/exp/champion_seq.cpp`, `build.sh` | solver de 1 thread nas regras da CVRPLib: relógio virtual, trajetória fixa por semente. Não use `wall()` em decisões de busca |
 | `harness/` | laboratório em instâncias completas: REPL em sandbox, juiz independente, ledger. **Congelado** |
 | `lab2/` | banco de recuperação: 36 subproblemas com melhoria conhecida; juiz, ferramentas MCP e execução remota |
 | `research/` | medições que sustentam `docs/INVESTIGACAO.md` |
