@@ -4,8 +4,8 @@
 """
 import argparse
 import json
-import math
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -33,8 +33,7 @@ def main():
     for name, cores in zip(a.instances.split(","), a.cores.split(";")):
         path = a.data / f"{name}.vrp"
         inst = verify.read_instance(path)
-        n = sum(1 for l in path.read_text().split("DEMAND_SECTION")[1].split("DEPOT")[0].splitlines()
-                if len(l.split()) == 2) - 1
+        n = int(re.search(r"^DIMENSION\s*:\s*(\d+)", path.read_text(), re.M)[1]) - 1  # clientes
         d = a.out / path.stem
         d.mkdir()
         env = {**os.environ, "TEL_OUT": str(d / "tel.jsonl"), "DIAG_DIR": str(d), "DIAG_CORES": cores,
