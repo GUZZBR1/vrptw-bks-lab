@@ -37,14 +37,18 @@ ROOT = Path(__file__).resolve().parent.parent
 AGENT_SOCKET = "agent.sock"
 OPERATOR_SOCKET = "operator.sock"
 
-# Só o canal do operador altera limites, permissões e protocolo.
-OPERATOR_ONLY = frozenset({"set_limits", "set_permissions", "set_protocol", "set_budget_total"})
+# Só o canal do operador altera limites, permissões, protocolo ou roda campanhas/auditoria.
+OPERATOR_ONLY = frozenset({
+    "set_limits", "set_permissions", "set_protocol", "set_budget_total",
+    "campaign", "audit_chain",
+})
 
 # Operações de uso que o agente pode chamar. Gastar CPU continua permitido, dentro do orçamento (M8).
 AGENT_OPS = frozenset({
     "ping", "budget", "champion", "result", "candidates",
     "evaluate", "compare", "submit", "submit_batch", "test_solver", "archive", "keep", "probe",
     "remote_submit", "remote_collect",
+    "mem_hypothesis", "mem_conclude", "mem_note", "mem_recall", "mem_log_cell",
 })
 
 
@@ -172,21 +176,49 @@ class SharedBudget:
         fcntl.flock(fd, fcntl.LOCK_EX)
         return fd
 
-    def _read(self):
+    def _read_state(self):
         if not self.path.exists():
-            return 0.0
-        return float(json.loads(self.path.read_text())["spent"])
+            return 0.0, self.total_s
+        data = json.loads(self.path.read_text())
+        return float(data["spent"]), float(data.get("total", self.total_s))
 
-    def _write(self, spent):
+    def _read(self):
+        return self._read_state()[0]
+
+    def _write(self, spent, total=None):
+        total = self.total_s if total is None else float(total)
         tmp = self.path.with_suffix(".tmp")
-        tmp.write_text(json.dumps({"spent": spent, "total": self.total_s}))
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump({"spent": spent, "total": total}, f, allow_nan=False)
+            f.flush()
+            os.fsync(f.fileno())
         os.replace(tmp, self.path)  # atômico: ninguém lê arquivo pela metade
 
-    def spent(self):
+    def snapshot(self):
         with self._mutex:
             fd = self._locked()
             try:
-                return self._read()
+                spent, total = self._read_state()
+                self.total_s = total
+                return {"spent": spent, "total": total}
+            finally:
+                fcntl.flock(fd, fcntl.LOCK_UN)
+                os.close(fd)
+
+    def spent(self):
+        return self.snapshot()["spent"]
+
+    def set_total(self, total_s):
+        total_s = float(total_s)
+        if not (total_s > 0 and math.isfinite(total_s)):
+            raise ValueError(f"total inválido: {total_s}")
+        with self._mutex:
+            fd = self._locked()
+            try:
+                spent, _ = self._read_state()
+                self.total_s = total_s
+                self._write(spent, total_s)
+                return {"spent": spent, "total": total_s}
             finally:
                 fcntl.flock(fd, fcntl.LOCK_UN)
                 os.close(fd)
@@ -199,11 +231,29 @@ class SharedBudget:
         with self._mutex:
             fd = self._locked()
             try:
-                spent = self._read()
-                if spent + seconds > self.total_s:
-                    raise ValueError(f"orçamento esgotado: gasto {spent:.1f}s de {self.total_s:.1f}s")
-                self._write(spent + seconds)
+                spent, total = self._read_state()
+                self.total_s = total
+                if spent + seconds > total:
+                    raise ValueError(f"orçamento esgotado: gasto {spent:.1f}s de {total:.1f}s")
+                self._write(spent + seconds, total)
                 return spent + seconds
+            finally:
+                fcntl.flock(fd, fcntl.LOCK_UN)
+                os.close(fd)
+
+    def adjust(self, delta):
+        """Ajusta o gasto após medição real (ex.: reconciliar reserva). Nunca fica negativo."""
+        delta = float(delta)
+        if not math.isfinite(delta):
+            raise ValueError(f"ajuste inválido: {delta}")
+        with self._mutex:
+            fd = self._locked()
+            try:
+                spent, total = self._read_state()
+                self.total_s = total
+                new_spent = max(0.0, spent + delta)
+                self._write(new_spent, total)
+                return new_spent
             finally:
                 fcntl.flock(fd, fcntl.LOCK_UN)
                 os.close(fd)

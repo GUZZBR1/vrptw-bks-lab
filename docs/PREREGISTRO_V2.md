@@ -25,28 +25,20 @@ Holdout lacrado (`sealed/`): não usado. Orçamento (U$ 3, 75 min, núcleo-horas
 | M2 modo determinístico | `core/sisr_v2.cpp` (`--iters N`) | Implementado, **só teste e depuração** | Mesma semente e mesmo N: saída idêntica byte a byte. Sem `--iters`, o caminho por relógio é o da V1. Resultados oficiais continuam por tempo (CVRPLib). |
 | M3 nó repetido | `harness/verify_v2.py` | Implementado | V1 aceitava (último vence); V2 levanta erro. |
 | M4 linha de rota malformada | `harness/verify_v2.py` | Implementado | V1 descartava em silêncio; V2 levanta erro. `check_text` converte em inviável. |
+| M5 manifesto de dados | `docs/MANIFEST_DATA_V2.sha256`, `harness/infra_v2.py`, `harness/judge_v2.py` | Implementado | Manifesto versionado no Git com 301 arquivos de `data/` (SHA-256). `judge_v2.py` valida ao iniciar; divergência interrompe. |
+| M6 canais e isolamento | `harness/infra_v2.py`, `harness/judge_v2.py` | Implementado | Dois sockets 0600 (`ipc/agent.sock` montado no REPL; `ctl/operator.sock` nunca montado). Operações de limite, permissão, protocolo e campanha existem só no operador; agente mantém autonomia de execução dentro do orçamento. Testado com `/usr/bin/bwrap` real. |
+| M7 trava de núcleos | `harness/infra_v2.py`, `harness/judge_v2.py`, `lab2/env.py` | Implementado | `CoreLease` (`flock` exclusivo) compartilhável via `LAB_CORE_LOCK` em todas as medições de `judge_v2.py` e `lab2/env.py`. |
+| M8 orçamento único | `harness/infra_v2.py`, `harness/judge_v2.py`, `lab2/env.py` | Implementado | `SharedBudget` atômico (com `fsync` + `flock`) compartilhável via `LAB_SHARED_BUDGET`. Recusa sem débito parcial; reconciliação de reserva no `lab2/`. |
+| M9 metadados obrigatórios | `harness/infra_v2.py`, `harness/judge_v2.py` | Implementado | `run_metadata` exigido em todo `run_job()` do `judge_v2.py` (SHA binário, compilador, CPU, carga média, semente, limite de tempo/iterações, SHA da instância) + `protocol="V2"`. |
 | Python 3.11 | `harness/agent_v2.py` | Implementado | V1 falha em `agent.py:96`; V2 compila em 3.11.2. Única mudança de código: expressão extraída para variável, mesma ordem de avaliação. |
 
-Equivalência verificada por `tests/test_v2.py` (10 testes, offline):
+Equivalência e ponta-a-ponta verificadas por `tests/test_v2.py`, `tests/test_infra_v2.py` e `tests/test_judge_v2.py` (offline + `/usr/bin/bwrap` real):
 - solver: hash de distâncias V1 = V2 em todos os casos rastreados; overflow exato; `--iters` reprodutível; time mode viável;
 - verificador: V2 = V1 em todas as soluções rastreadas (`*.old.sol`); diferença só nos dois defeitos;
-- casos calculados à mão, e `dec_v2` exato em overflow.
-
-## Não implementado nesta V2 (com motivo)
-
-- **M6 isolamento do juiz:** validado antes de qualquer mudança, conforme pedido. Resultado: um ro-bind de
-  `ipc/` **não** impede `connect()` ao socket do juiz (o kernel não aplica somente-leitura a conexões de socket;
-  escrita é bloqueada com EROFS). Logo o REPL alcança todas as operações do juiz, inclusive as que gastam ou
-  promovem campeão. O orçamento continua sendo aplicado pelo juiz. Mudar esse modelo é decisão de arquitetura:
-  pendente de aprovação. Testado com `unshare` + bind somente-leitura, que é o mecanismo do `bwrap --ro-bind`;
-  o próprio `bwrap` não pôde ser compilado aqui (falta `libcap`), então não foi testado diretamente.
-- **M5** (manifesto de dados versionado), **M7** (trava de núcleos), **M8** (orçamento único), **M9** (metadados
-  de reprodutibilidade): exigem alterar `harness/judge.py` e `lab2/`. Adiados até a decisão sobre M6, para
-  evitar duas mudanças de arquitetura no mesmo juiz.
+- juiz V2 e `lab2/`: M5–M9 ponta a ponta (sockets 0600, bloqueio de operações do operador no canal do agente, `CoreLease` e `SharedBudget` compartilhados, `verify_v2` estrito e metadados M9 no ledger).
 
 ## Limites
 
 - Não há comparação V1 x V2 de *resultados de busca* com tempo: a V1 não tem modo determinístico. A equivalência
   é provada por código (distâncias, verificação) e por reprodutibilidade da V2, não por igualdade de trajetórias.
-- Exposição histórica de D1 para as instâncias fora de `research/cases` continua não verificada (`data/` ausente).
 - Nenhum resultado V2 existe ainda. Uma execução V2 só pode ser rotulada como tal após este pré-registro ser aprovado.

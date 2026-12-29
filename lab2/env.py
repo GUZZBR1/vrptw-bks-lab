@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "harness"))
 from persistence import save_json
 import cluster  # noqa: E402
+import infra_v2  # noqa: E402
 import procs  # noqa: E402
 import safefs  # noqa: E402
 import sandbox  # noqa: E402
@@ -52,10 +53,24 @@ def load(path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
 
+def budget_store():
+    """Orçamento compartilhado (M8): pode apontar para o mesmo arquivo do juiz via LAB_SHARED_BUDGET."""
+    path = Path(os.environ.get("LAB_SHARED_BUDGET", str(SECRET / "budget.json")))
+    return infra_v2.SharedBudget(path, BUDGET)
+
+
+def core_lock_path():
+    """Trava de núcleos compartilhada (M7): pode apontar para a mesma trava do juiz via LAB_CORE_LOCK."""
+    return Path(os.environ.get("LAB_CORE_LOCK", str(SECRET / "cores.lock")))
+
+
+def spent():
+    return budget_store().spent()
+
+
 def spend(seconds):
-    path = SECRET / "spent.json"
-    total = load(path, 0.0) + seconds
-    save_json(path, total)
+    total = budget_store().adjust(seconds)
+    save_json(SECRET / "spent.json", total)
     return total
 
 
@@ -194,8 +209,9 @@ def evaluate(text, part, limit, seeds, *, replay=None, binary=None):
         finally:
             free.put(core)
 
-    with ThreadPoolExecutor(len(_physical)) as ex:
-        results = list(ex.map(one, jobs))
+    with infra_v2.CoreLease(core_lock_path()):
+        with ThreadPoolExecutor(len(_physical)) as ex:
+            results = list(ex.map(one, jobs))
     if [(r['case'], r['seed']) for r in results] != jobs:
         raise ValueError('lote incompleto')
     return results
@@ -245,14 +261,21 @@ def tool_evaluate(source, time_limit=10, seeds=2):
     reserve = n * seeds * (time_limit + 5)
     try:
         KERNEL.pause()
-        if load(SECRET / "spent.json", 0.0) + reserve > BUDGET:
+        store = budget_store()
+        snap = store.snapshot()
+        if snap["spent"] + reserve > snap["total"]:
             return "recusado: orçamento de CPU insuficiente"
         binary = build(text)
-        # A failed/interrupted batch retains its reservation; never refund unknown work.
-        spend(reserve)
+        try:
+            # A failed/interrupted batch retains its reservation; never refund unknown work.
+            total = store.charge(reserve)
+        except ValueError:
+            return "recusado: orçamento de CPU insuficiente"
+        save_json(SECRET / "spent.json", total)
         results = evaluate(text, "dev", time_limit, range(1, seeds + 1), binary=binary)
         pct, rows = score(results)
-        spend(sum(r["wall"] for r in rows) - reserve)
+        total = store.adjust(sum(r["wall"] for r in rows) - reserve)
+        save_json(SECRET / "spent.json", total)
     finally:
         KERNEL.resume()
     digest = hashlib.sha256(text).hexdigest()[:16]
@@ -355,7 +378,7 @@ KERNEL = Kernel()
 
 
 def tool_python(code, timeout=120):
-    if load(SECRET / "spent.json", 0.0) >= BUDGET:
+    if spent() >= BUDGET:
         return "recusado: orçamento de CPU esgotado"
     return KERNEL.run(code, min(900, max(5, int(timeout)))) or "(sem saída)"
 
@@ -420,7 +443,7 @@ def serve():
                 fn = {"python": tool_python, "evaluate": tool_evaluate, "memory": tool_memory,
                       "cluster_submit": tool_cluster_submit, "cluster_collect": tool_cluster_collect}[msg["params"]["name"]]
                 text = fn(**msg["params"].get("arguments", {}))
-                text += f"\n[custos] CPU usada {load(SECRET / 'spent.json', 0.0) / 3600:.2f} de {BUDGET / 3600:.2f} núcleo-h"
+                text += f"\n[custos] CPU usada {spent() / 3600:.2f} de {BUDGET / 3600:.2f} núcleo-h"
                 result = {"content": [{"type": "text", "text": text}]}
             except Exception as exc:
                 result = {"content": [{"type": "text", "text": f"erro: {exc}"}], "isError": True}
