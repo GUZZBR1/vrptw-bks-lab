@@ -152,7 +152,7 @@ def columns(x0, width, title, labels, values, texts, xlabel):
 
 
 def figure_barrier():
-    # histórico público refeito com research/steps.py (1051 blocos que melhoram, frota igual)
+    # research/steps_2026-12-28.json (1051 blocos que melhoram, frota igual); refazer com research/steps_history.py
     out = ["#block(width: 160mm, height: 50mm)["]
     out += columns(35, 90, "Mudanças que melhoram" if PT else "Improving changes",
                    ["1–2", "3–4", "5–8", "9–16", "17+"], [99, 138, 352, 300, 162], [99, 138, 352, 300, 162],

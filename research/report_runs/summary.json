@@ -76,21 +76,6 @@
     "998.80",
     "2216.40"
    ]
-  },
-  {
-   "instance": "XLTW-Test-n1281",
-   "seed": 1,
-   "limit_s": 2304.0,
-   "real_s": 2301.0,
-   "ok": true,
-   "routes": 154,
-   "distance": 137283,
-   "why": "ok",
-   "returncode": 0,
-   "virtual_real": [
-    "1055.80",
-    "2301.00"
-   ]
   }
  ]
 }

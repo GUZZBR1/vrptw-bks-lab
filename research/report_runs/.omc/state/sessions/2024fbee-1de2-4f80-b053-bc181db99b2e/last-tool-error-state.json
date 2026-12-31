@@ -1,7 +1,0 @@
-{
-  "tool_name": "Bash",
-  "tool_input_preview": "{\"command\":\"cd /home/gusta/projetos/vrptw-bks-lab; echo \\\"--sealed\\\"; cat sealed/sealed.json | head -30; ls -l --time-style=full-iso research/report_runs/ sealed/; sha256sum workspace/exp/champion_seq...",
-  "error": "Exit code 127\n--sealed\n{\n \"instances\": [\n  \"XLTW-Test-n1281\",\n  \"XLTW-Test-n1374\",\n  \"XLTW-Test-n1468\",\n  \"XLTW-Test-n1514\",\n  \"XLTW-Test-n1561\",\n  \"XLTW-Test-n1608\",\n  \"XLTW-Test-n1654\",\n  \"XLTW-Test-n1841\",\n  \"XTW-n148\",\n  \"XTW-n167\",\n  \"XTW-n200\",\n  \"XTW-n223\",\n  \"XTW-n242\",\n  \"XTW-n275\",\n  \"XTW-n280\",\n  \"XTW-n294\",\n  \"XTW-n308\",\n  \"XTW-n327\",\n  \"XTW-n351\",\n  \"XTW-n359\"\n ],\n \"criado\": \"2026-12-27\",\n \"nota\": \"nunca executadas em juiz, ajuste ou benchmark; usar s\\u00f3 na avalia\\u00e7\\u00e3o fi...",
-  "timestamp": "2026-12-29T23:30:27.935Z",
-  "retry_count": 1
-}
